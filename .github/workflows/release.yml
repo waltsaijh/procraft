@@ -165,19 +165,9 @@ jobs:
           PROCRAFT_KEY_PASSWORD: ${{ secrets.PROCRAFT_KEY_PASSWORD }}
         run: |
           mkdir -p "$GITHUB_WORKSPACE/dist"
-          for build in arm64-v8a:arm64 armeabi-v7a:legacy-armeabi-v7a; do
-            ./gradlew --no-daemon :app:assembleRelease "-Pprocraft.abis=${build%:*}" "-Pprocraft.version=$VERSION"
-            cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/dist/procraft-$VERSION-android-${build#*:}.apk"
-          done
-          # ProCraft Pocket, the phone app (pocket/, only in builds given -Pprocraft.pocket=true, so
-          # the tablet's above have none of it): its own app ID and version, a nightly's date and
-          # number added as the tablet app's are, and the same key
-          pocket="$(sed -n 's/^pocket\.version=//p' ../pocket/android/version.properties | tr -d '\r' | head -n 1)"
-          case "$VERSION" in *-nightly.*) pocket="$pocket-nightly.${VERSION##*-nightly.}" ;; esac
-          for build in arm64-v8a:arm64 armeabi-v7a:legacy-armeabi-v7a; do
-            ./gradlew --no-daemon -Pprocraft.pocket=true :pocket-app:assembleRelease "-Pprocraft.abis=${build%:*}" "-Ppocket.version=$pocket"
-            cp ../pocket/android/app/build/outputs/apk/release/pocket-app-release.apk "$GITHUB_WORKSPACE/dist/procraft-pocket-$pocket-android-${build#*:}.apk"
-          done
+          # this fork releases the Traditional Chinese tablet app alone: arm64, no Pocket
+          ./gradlew --no-daemon :app:assembleRelease "-Pprocraft.abis=arm64-v8a" "-Pprocraft.version=$VERSION"
+          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/dist/procraft-$VERSION-android-arm64.apk"
 
       - name: APK
         run: |
@@ -206,6 +196,8 @@ jobs:
         run: rm -f "$RUNNER_TEMP/release.p12"
 
   desktop:
+    # this fork releases the Android tablet app alone
+    if: ${{ false }}
     needs: stock-quick-looks
     name: Desktop (${{ matrix.name }})
     strategy:
@@ -287,10 +279,11 @@ jobs:
           if-no-files-found: error
 
   macos:
+    # this fork releases the Android tablet app alone
+    if: ${{ false }}
     needs: stock-quick-looks
     name: Desktop (macos-universal)
     # only once the Mac app is to ship: the repository's variable RELEASE_MAC set to true
-    if: ${{ !github.event.repository.private && vars.RELEASE_MAC == 'true' }}
     continue-on-error: true
     runs-on: macos-15
     env:
@@ -350,10 +343,11 @@ jobs:
 
   # the iPad app: unsigned for sideloading tools; on manual runs also signed for testers
   ipados:
+    # this fork releases the Android tablet app alone
+    if: ${{ false }}
     needs: stock-quick-looks
     name: iPadOS (IPA)
     # released once the repository's variable RELEASE_IPAD is true; built on manual runs always
-    if: ${{ !github.event.repository.private && (github.event_name == 'workflow_dispatch' || vars.RELEASE_IPAD == 'true') }}
     continue-on-error: true
     runs-on: macos-15
     env:
@@ -430,6 +424,8 @@ jobs:
 
   # Windows on ARM: cross-built on the x64 runner, which has Visual Studio's ARM64 build tools
   windows-arm64:
+    # this fork releases the Android tablet app alone
+    if: ${{ false }}
     needs: stock-quick-looks
     name: Desktop (windows-arm64)
     runs-on: windows-2025
@@ -489,9 +485,10 @@ jobs:
   # Linux on 64-bit ARM: built on GitHub's ARM runner, on the public repository alone (a private
   # one has no ARM runners on its plan); an older Ubuntu, as for x86_64, for glibc 2.35 or newer
   linux-aarch64:
+    # this fork releases the Android tablet app alone
+    if: ${{ false }}
     needs: stock-quick-looks
     name: Desktop (linux-aarch64)
-    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-22.04-arm
     continue-on-error: true
     env:
@@ -545,10 +542,9 @@ jobs:
 
   release:
     name: GitHub Release
-    needs: [apk, desktop, windows-arm64, linux-aarch64, macos, ipados]
-    # the Mac, iPad, Windows on ARM and Linux on ARM jobs may have been skipped (a private
-    # repository, their variables unset) or left out their files
-    if: ${{ github.ref_type == 'tag' && !cancelled() && needs.apk.result == 'success' && needs.desktop.result == 'success' }}
+    # this fork releases the Android tablet app alone
+    needs: [apk]
+    if: ${{ github.ref_type == 'tag' && !cancelled() && needs.apk.result == 'success' }}
     runs-on: ubuntu-24.04
     permissions:
       contents: write
