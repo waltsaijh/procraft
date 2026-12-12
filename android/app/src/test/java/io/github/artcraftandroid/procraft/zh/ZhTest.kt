@@ -53,7 +53,7 @@ class ZhTest {
         assertEquals("清除影片？\n此動作無法還原。", zh("Purge Video?\nThis can't be undone."))
         // a place stays within its line: the title isn't swallowed into the first pattern's place
         assertEquals(
-            "檔案對 Pens 來說太大\n這個檔案對這台裝置上的 Pens 來說太大。因此改用內建讀取器輸入其中的筆刷，看起來可能會稍有不同。Pens 仍保持開啟。",
+            "檔案對 Pens 來說太大\n這個檔案對這台裝置上的 Pens 來說太大。已改用內建讀取器匯入筆刷，筆觸外觀可能略有不同。Pens 仍保持開啟。",
             zh(
                 "File too big for Pens\nThis file is too big for Pens on this device. Its brushes came in with the built-in " +
                     "reader instead, so they may look a little different. Pens is still on.",

@@ -88,7 +88,7 @@ class SubmeshRowSwipeTouchTest {
             val y = touch.middleOf("row3")
             touch.swipe(y, -60f, speed)
             val before = locks
-            touch.tap("Lock", y)
+            touch.tap("鎖定", y)
             assertEquals("Lock after a swipe left ${speed.name}", before + 1, locks)
             val picked = picks
             touch.swipe(y, 60f, speed)

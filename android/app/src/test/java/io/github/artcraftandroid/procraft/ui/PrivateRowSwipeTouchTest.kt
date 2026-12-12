@@ -91,7 +91,7 @@ class PrivateRowSwipeTouchTest {
             val y = touch.middleOf("row3")
             touch.swipe(y, -150f, speed)
             val before = privates
-            touch.tap("Private", y)
+            touch.tap("私密", y)
             assertEquals("private after a swipe left ${speed.name}", before + 1, privates)
             assertEquals("shut after ${speed.name}", 0f, compose.onNodeWithTag("row3", useUnmergedTree = true).fetchSemanticsNode().positionInRoot.x, 0.5f)
         }

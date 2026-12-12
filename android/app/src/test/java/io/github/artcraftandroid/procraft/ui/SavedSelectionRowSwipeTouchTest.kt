@@ -88,14 +88,14 @@ class SavedSelectionRowSwipeTouchTest {
     fun aSelectionSwipedLeftShowsDeleteAndATapLoadsIt() {
         show()
         for (speed in RowSwipeTouch.SPEEDS) {
-            val y = touch.middleOf("Selection 4")
+            val y = touch.middleOf("選取範圍 4")
             touch.swipe(y, -60f, speed)
             assertEquals("swiped left ${speed.name}", 3, opened)
             val deleted = deletes
-            touch.tap("Delete", y)
+            touch.tap("刪除", y)
             assertEquals("Delete ${speed.name}", deleted + 1, deletes)
             val tapped = taps
-            touch.tap("Selection 4", y)
+            touch.tap("選取範圍 4", y)
             assertEquals("loaded ${speed.name}", tapped + 1, taps)
         }
     }

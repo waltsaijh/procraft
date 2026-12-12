@@ -93,7 +93,7 @@ class PresetRowSwipeTouchTest {
             touch.swipe(y, -100f, speed)
             assertEquals("swiped left ${speed.name}", 3, opened)
             val edited = edits
-            touch.tap("Edit", y)
+            touch.tap("編輯", y)
             assertEquals("Edit ${speed.name}", edited + 1, edits)
             val picked = picks
             touch.tap("Preset 3", y)
