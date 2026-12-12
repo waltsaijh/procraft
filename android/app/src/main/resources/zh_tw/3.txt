@@ -1,0 +1,576 @@
+# 第 3 部分：筆刷庫、筆刷工作室、動畫、文字、畫布資訊、圖庫、自訂畫布、繪圖指引
+
+# 筆刷庫
+Brush ⇒ 筆刷
+Brushes ⇒ 筆刷
+Brush Set ⇒ 筆刷組
+Brush library ⇒ 筆刷庫
+Brush Library ⇒ 筆刷庫
+Brush libraries ⇒ 筆刷庫
+Back to libraries ⇒ 返回筆刷庫清單
+Restore default library ⇒ 恢復預設筆刷庫
+Create new library ⇒ 建立筆刷庫
+Untitled library ⇒ 未命名筆刷庫
+Untitled Set ⇒ 未命名筆刷組
+Untitled Brush ⇒ 未命名筆刷
+This library has no brushes yet ⇒ 此筆刷庫還沒有筆刷
+Make a set with +, then brushes in it, or bring brushes in from your files. ⇒ 先點一下「+」建立筆刷組，再到組內建立筆刷，或從檔案匯入筆刷。
+Delete this library? ⇒ 刪除此筆刷庫？
+Its sets and brushes go with it. ⇒ 其中的筆刷組與筆刷都會一併刪除。
+Delete these brushes? ⇒ 刪除這些筆刷？
+Delete this brush? ⇒ 刪除此筆刷？
+Delete this set and its brushes? ⇒ 刪除此筆刷組及其中的筆刷？
+Create new brush ⇒ 建立筆刷
+Create new set ⇒ 建立筆刷組
+Import from Files ⇒ 從「檔案」匯入
+Customize icon ⇒ 自訂圖示
+Reset brush? ⇒ 重設筆刷？
+Its settings go back to how it came. It can't be undone. ⇒ 筆刷設定將恢復為初始值。此動作無法還原。
+It can't be brought back. ⇒ 刪除後無法復原。
+Imported ⇒ 已匯入
+Legacy ⇒ 舊版
+A combined brush can't take another one. Uncombine it first. ⇒ 組合筆刷無法再加入其他筆刷，請先取消組合。
+A brush that comes with the app can't be combined. Duplicate it first. ⇒ App 內建的筆刷無法組合，請先建立複本。
+No brush QR codes could be read in this picture. ⇒ 無法從這張圖片中讀取任何筆刷 QR 碼。
+Pack ⇒ 套件
+Watercolor ⇒ 水彩
+Double ⇒ 雙重
+Own shape ⇒ 自訂形狀
+
+# 筆刷組名稱（Procreate 內建筆刷庫用語）
+Sketching ⇒ 素描
+Inking ⇒ 上墨
+Drawing ⇒ 繪圖
+Painting ⇒ 繪畫
+Artistic ⇒ 藝術
+Calligraphy ⇒ 書法
+Airbrushing ⇒ 噴槍
+Textures ⇒ 紋理
+Abstract ⇒ 抽象
+Charcoals ⇒ 炭筆
+Elements ⇒ 元素
+Spraypaints ⇒ 噴漆
+Spray Paint ⇒ 噴漆
+Materials ⇒ 材質
+Vintage ⇒ 復古
+Luminance ⇒ 光亮
+Industrial ⇒ 工業
+Organic ⇒ 有機
+Water ⇒ 水
+Touchups ⇒ 修飾
+Retro ⇒ 懷舊
+Watercolour ⇒ 水彩
+Nature ⇒ 自然
+Effects ⇒ 特效
+Pixel ⇒ 像素
+Earth ⇒ 大地
+Pencils ⇒ 鉛筆
+Pens ⇒ 鋼筆
+Inks ⇒ 墨水
+Markers ⇒ 麥克筆
+Pastels ⇒ 粉彩
+Oils ⇒ 油畫
+Paints ⇒ 顏料
+Gouache ⇒ 不透明水彩
+Watercolors ⇒ 水彩
+Charcoal ⇒ 炭筆
+Basics ⇒ 基本
+Lettering ⇒ 字體設計
+Comics ⇒ 漫畫
+Design ⇒ 設計
+Grunge ⇒ 斑駁
+Street Art ⇒ 街頭藝術
+Digital ⇒ 數位
+Creative ⇒ 創意
+
+# 筆刷組圖示
+Angled Brush ⇒ 斜角筆刷
+Artboard ⇒ 畫板
+Asterisk ⇒ 星號
+Bell ⇒ 鈴鐺
+Bookmark ⇒ 書籤
+Cactus ⇒ 仙人掌
+Checkmark ⇒ 勾號
+Cloud ⇒ 雲朵
+Controller ⇒ 遊戲手把
+Dart ⇒ 飛鏢
+Diamond ⇒ 鑽石
+Dice ⇒ 骰子
+Drop ⇒ 水滴
+Fan Brush ⇒ 扇形筆刷
+Film Tape ⇒ 底片
+Fish ⇒ 魚
+Flag ⇒ 旗子
+Flame ⇒ 火焰
+Flash ⇒ 閃電
+Flower ⇒ 花
+Hammer ⇒ 鐵鎚
+Headphones ⇒ 耳機
+Heart ⇒ 愛心
+Home ⇒ 房子
+Moon ⇒ 月亮
+Note ⇒ 音符
+Pen ⇒ 鋼筆
+Plane ⇒ 飛機
+Puzzle ⇒ 拼圖
+Rocket ⇒ 火箭
+Spark ⇒ 火花
+Star ⇒ 星星
+Sun ⇒ 太陽
+Swoosh ⇒ 勾勒
+Sword ⇒ 劍
+Ticket ⇒ 票券
+Tree ⇒ 樹
+Umbrella ⇒ 雨傘
+Wand ⇒ 魔杖
+Wizard Hat ⇒ 巫師帽
+
+# 筆刷工作室
+Brush Studio ⇒ 筆刷工作室
+Drawing Pad ⇒ 繪圖板
+Randomise ⇒ 隨機
+Link tip sizes ⇒ 連動筆尖尺寸
+New reset point? ⇒ 建立新的重設點？
+Resetting the brush will bring it back to how it is now. It can't be undone. ⇒ 之後重設筆刷時，會回到目前的狀態。此動作無法還原。
+Reset this brush? ⇒ 重設此筆刷？
+It goes back to its last reset point, or to how it came. It can't be undone. ⇒ 筆刷會回到上一個重設點，或原本的狀態。此動作無法還原。
+Made by {0} ⇒ 製作者：{0}
+Made by  ⇒ 製作者：
+Create new reset point ⇒ 建立新的重設點
+Reset brush ⇒ 重設筆刷
+Last reset point: {0} ⇒ 上一個重設點：{0}
+Preview size ⇒ 預覽尺寸
+3D preview ⇒ 3D 預覽
+Clear drawing pad ⇒ 清除繪圖板
+Reset all brush settings ⇒ 重設所有筆刷設定
+Back space ⇒ 退格
+Uncombine these brushes? ⇒ 取消組合這些筆刷？
+The pair becomes two brushes again, side by side in the set. It can't be undone. ⇒ 組合筆刷會拆成兩支筆刷，並排顯示在筆刷組中。此動作無法還原。
+Uncombine ⇒ 取消組合
+Primary ⇒ 主要
+Secondary ⇒ 次要
+Combine Mode ⇒ 組合模式
+No filtering ⇒ 無過濾
+Classic filtering ⇒ 經典過濾
+Improved filtering ⇒ 改良過濾
+Stroke path ⇒ 筆觸路徑
+Stroke properties ⇒ 筆觸屬性
+Spacing ⇒ 間距
+Spacing Jitter ⇒ 間距抖動
+Jitter Lateral ⇒ 橫向抖動
+Jitter Linear ⇒ 縱向抖動
+StreamLine ⇒ 線條平滑
+Motion filtering ⇒ 動態過濾
+Expression ⇒ 表現
+Taper ⇒ 錐化
+Pressure taper ⇒ 壓力錐化
+Tip ⇒ 筆尖
+Tip animation ⇒ 筆尖動畫
+Touch taper ⇒ 觸控錐化
+Taper properties ⇒ 錐化屬性
+Classic taper ⇒ 經典錐化
+Shape ⇒ 形狀
+Shape Source ⇒ 形狀來源
+Input style ⇒ 輸入樣式
+Touch only ⇒ 僅觸控
+Azimuth ⇒ 方位角
+Azimuth and barrel roll ⇒ 方位角與筆身旋轉
+Relative to stroke ⇒ 相對於筆觸
+Touch properties ⇒ 觸控屬性
+Rotation ⇒ 旋轉
+Shape properties ⇒ 形狀屬性
+Scatter ⇒ 散佈
+Count ⇒ 數量
+Count jitter ⇒ 數量抖動
+Randomized ⇒ 隨機化
+Flip X ⇒ 水平翻轉
+Flip Y ⇒ 垂直翻轉
+Pressure Roundness ⇒ 壓力圓度
+Tilt roundness ⇒ 傾斜圓度
+Roundness Vertical Jitter ⇒ 圓度垂直抖動
+Roundness Horizontal Jitter ⇒ 圓度水平抖動
+Shape filtering ⇒ 形狀過濾
+Grain ⇒ 顆粒
+Grain Source ⇒ 顆粒來源
+Grain behavior ⇒ 顆粒行為
+Moving ⇒ 移動
+Texturized ⇒ 紋理化
+Movement ⇒ 移動量
+Depth ⇒ 深度
+Depth minimum ⇒ 最小深度
+Depth jitter ⇒ 深度抖動
+Offset jitter ⇒ 偏移抖動
+Blend mode ⇒ 混合模式
+Contrast ⇒ 對比
+Grain filtering ⇒ 顆粒過濾
+3D grain behaviour ⇒ 3D 顆粒行為
+Grain follows camera ⇒ 顆粒跟隨相機
+Rendering ⇒ 渲染
+Rendering mode ⇒ 渲染模式
+Light Glaze ⇒ 輕度上光
+Uniformed Glaze ⇒ 均勻上光
+Intense Glaze ⇒ 強烈上光
+Heavy Glaze ⇒ 重度上光
+Uniform Blending ⇒ 均勻混合
+Intense Blending ⇒ 強烈混合
+Blending ⇒ 混合
+Flow ⇒ 流量
+Wet edges ⇒ 濕邊
+Burnt edges ⇒ 焦邊
+Burnt edges mode ⇒ 焦邊模式
+Luminance blending ⇒ 明度混合
+Alpha Threshold ⇒ Alpha 臨界值
+Threshold Amount ⇒ 臨界值大小
+Classic Normal Combine mode ⇒ 經典正常組合模式
+Wet Mix ⇒ 濕潤混合
+Wet mix ⇒ 濕潤混合
+Dilution ⇒ 稀釋
+Charge ⇒ 含色量
+Attack ⇒ 附著力
+Pull ⇒ 拉力
+Grade ⇒ 等級
+Blur jitter ⇒ 模糊抖動
+Wetness jitter ⇒ 濕度抖動
+Color dynamics ⇒ 顏色動態
+Stamp color jitter ⇒ 印章顏色抖動
+Lightness ⇒ 亮度
+Darkness ⇒ 暗度
+Secondary color ⇒ 次要顏色
+Secondary Color ⇒ 次要顏色
+Stroke color jitter ⇒ 筆觸顏色抖動
+Color pressure ⇒ 壓力對顏色的影響
+Color tilt ⇒ 傾斜對顏色的影響
+Color barrel roll ⇒ 筆身旋轉對顏色的影響
+Dynamics ⇒ 動態
+Speed ⇒ 速度
+Jitter ⇒ 抖動
+Stylus ⇒ 觸控筆
+Bleed ⇒ 滲化
+Tilt ⇒ 傾斜
+Gradation ⇒ 漸變
+Size compression ⇒ 尺寸壓縮
+Barrel roll ⇒ 筆身旋轉
+Cursor outline ⇒ 游標外框
+Hover ⇒ 懸停
+Estimated pressure ⇒ 估計壓力
+Hover fill ⇒ 懸停填充
+Properties ⇒ 屬性
+Brush properties ⇒ 筆刷屬性
+Orient to screen ⇒ 依螢幕定向
+Smudge Pull ⇒ 塗抹拉力
+Brush behavior ⇒ 筆刷行為
+Maximum size ⇒ 最大尺寸
+Minimum size ⇒ 最小尺寸
+Maximum opacity ⇒ 最大不透明度
+Minimum opacity ⇒ 最小不透明度
+3D Materials ⇒ 3D 材質
+Metallic ⇒ 金屬度
+Metallic Source ⇒ 金屬度來源
+Roughness ⇒ 粗糙度
+Roughness Source ⇒ 粗糙度來源
+Preview render ⇒ 預覽渲染
+Preview properties ⇒ 預覽屬性
+Use stamp preview ⇒ 使用印章預覽
+Pressure Minimum ⇒ 最小壓力
+Pressure Scale ⇒ 壓力比例
+Tilt angle ⇒ 傾斜角度
+About this brush ⇒ 關於此筆刷
+Smooth ⇒ 平滑
+Follow stroke ⇒ 跟隨筆觸
+Sharp ⇒ 尖銳
+Blunt ⇒ 鈍
+Stamp ⇒ 印章
+Rolling ⇒ 滾動
+Follow size ⇒ 跟隨尺寸
+Cropped ⇒ 裁切
+Disabled ⇒ 停用
+Non-Metallic ⇒ 非金屬
+Glossy ⇒ 光澤
+Matte ⇒ 霧面
+Diameter ⇒ 直徑
+Ink ⇒ 墨水
+Other ⇒ 其他
+Slow ⇒ 慢速
+
+# 形狀與顆粒編輯器
+Shape Editor ⇒ 形狀編輯器
+Grain Editor ⇒ 顆粒編輯器
+Metallic Editor ⇒ 金屬度編輯器
+Roughness Editor ⇒ 粗糙度編輯器
+Auto repeat ⇒ 自動重複
+Image source options ⇒ 影像來源選項
+Import a photo ⇒ 匯入照片
+Import a file ⇒ 匯入檔案
+Source Library ⇒ 來源庫
+Search Library ⇒ 搜尋來源庫
+Grain scale ⇒ 顆粒比例
+Rotate ⇒ 旋轉
+Border overlap ⇒ 邊框重疊
+Maximal ⇒ 最大
+Mask hardness ⇒ 遮色片硬度
+Soft ⇒ 柔和
+Hard ⇒ 硬
+Mirror overlap ⇒ 鏡像重疊
+Pyramid blending ⇒ 金字塔混合
+Blank ⇒ 空白
+
+# 動畫輔助
+Pause ⇒ 暫停
+Play ⇒ 播放
+New Page ⇒ 新增頁面
+Add Frame ⇒ 加入影格
+Loop ⇒ 循環
+Ping-Pong ⇒ 來回
+One Shot ⇒ 播放一次
+Frames Per Second ⇒ 每秒影格數
+Frames per second ⇒ 每秒影格數
+Onion skin frames ⇒ 洋蔥皮影格
+Onion skin opacity ⇒ 洋蔥皮不透明度
+Blend primary frame ⇒ 混合主影格
+Onion skin colors ⇒ 洋蔥皮顏色
+Onion skin ⇒ 洋蔥皮
+Page options ⇒ 頁面選項
+Frame options ⇒ 影格選項
+Hold duration ⇒ 停留時間
+In-between ⇒ 補間
+Next frame ⇒ 下一個影格
+Previous frame ⇒ 上一個影格
+Animation ⇒ 動畫
+
+# 動畫匯出
+Max Resolution ⇒ 最大解析度
+Web Ready ⇒ 網頁用
+Dithering ⇒ 遞色
+Per frame color palette ⇒ 每個影格使用獨立調色盤
+Transparent background ⇒ 透明背景
+Export\nSettings ⇒ 匯出\n設定
+Animated rotate ⇒ 動態旋轉
+Animated swing ⇒ 動態擺動
+Animation duration ⇒ 動畫長度
+Zoom distance ⇒ 縮放距離
+Ease ⇒ 緩動
+Show environment ⇒ 顯示環境
+Show Environment ⇒ 顯示環境
+
+# 文字
+Text ⇒ 文字
+Text editing ⇒ 文字編輯
+Rasterize this text layer? ⇒ 將此文字圖層點陣化？
+Its text can't be edited afterwards; you can paint on it. ⇒ 之後就無法編輯其中的文字，但可以在上面繪畫。
+Edit style ⇒ 編輯樣式
+Keyboard ⇒ 鍵盤
+Typeface ⇒ 字體
+Font ⇒ 字型
+Style ⇒ 樣式
+Kerning ⇒ 字距微調
+Tracking ⇒ 字元間距
+Leading ⇒ 行距
+Baseline ⇒ 基線
+Attributes ⇒ 屬性
+Underline ⇒ 底線
+Outline ⇒ 外框
+Regular ⇒ 標準
+Thin ⇒ 極細
+Light ⇒ 細
+Medium ⇒ 中等
+Sans Serif ⇒ 無襯線
+Sans Serif Condensed ⇒ 無襯線窄體
+Serif ⇒ 襯線
+Monospace ⇒ 等寬
+Serif Monospace ⇒ 襯線等寬
+Casual ⇒ 休閒
+Cursive ⇒ 草寫
+Small Caps ⇒ 小型大寫
+
+# 畫布資訊
+Canvas Info ⇒ 畫布資訊
+About this artwork ⇒ 關於此作品
+Dimensions ⇒ 尺寸
+Color profile ⇒ 色彩描述檔
+Video settings ⇒ 影片設定
+Statistics ⇒ 統計資料
+Date created ⇒ 建立日期
+Date modified ⇒ 修改日期
+Pixel width ⇒ 像素寬度
+Pixel height ⇒ 像素高度
+Physical width ⇒ 實際寬度
+Physical height ⇒ 實際高度
+DPI ⇒ DPI
+Maximum layers ⇒ 圖層數上限
+Maximum Layers ⇒ 圖層數上限
+Layers used ⇒ 已使用的圖層
+Layers available ⇒ 可用的圖層
+{d0} of {d1} ⇒ {0}／{1}
+Assisted layers ⇒ 輔助圖層
+Clipping layers ⇒ 剪裁圖層
+Layer masks ⇒ 圖層遮色片
+Layer groups ⇒ 圖層群組
+Current color profile ⇒ 目前的色彩描述檔
+Available color profiles ⇒ 可用的色彩描述檔
+Video quality ⇒ 影片品質
+Video resolution ⇒ 影片解析度
+Video file size ⇒ 影片檔案大小
+Video codec ⇒ 影片編解碼器
+Total strokes made ⇒ 筆觸總數
+Tracked time ⇒ 累計時間
+Total file size ⇒ 檔案總大小
+Change color profile? ⇒ 要更改色彩描述檔嗎？
+Its colours keep their values and look as the new profile shows them, in the time-lapse recording too. ⇒ 色彩數值會維持不變，畫面和縮時影片都會依新的描述檔呈現色彩。
+Author photo ⇒ 作者照片
+Add a photo ⇒ 加入照片
+Sign here ⇒ 在此簽名
+Clear the signature ⇒ 清除簽名
+Set color profile "{0}" ⇒ 設定色彩描述檔「{0}」
+Generic CMYK ⇒ 一般 CMYK
+
+# 圖庫
+Tap + to start a new canvas ⇒ 點一下「+」建立畫布
+New canvas ⇒ 新畫布
+Delete “{0}”? ⇒ 刪除「{0}」？
+Delete {0}? ⇒ 刪除 {~0}？
+Its 1 artwork goes with it. {0} ⇒ 其中的 1 件作品會一併刪除。{~0}
+Its {d0} artworks go with it. {1} ⇒ 其中的 {0} 件作品都會一併刪除。{~1}
+Their 1 artwork go with them. {0} ⇒ 其中的 1 件作品會一併刪除。{~0}
+Their {d0} artworks go with them. {1} ⇒ 其中的 {0} 件作品都會一併刪除。{~1}
+The stacks' artworks go with them, 1 artwork in all. {0} ⇒ 堆疊中的作品會一併刪除，共 1 件。{~0}
+The stacks' artworks go with them, {d0} artworks in all. {1} ⇒ 堆疊中的作品會一併刪除，共 {0} 件。{~1}
+This can't be undone. ⇒ 此動作無法還原。
+Delete {d0} stacks? ⇒ 刪除 {0} 個堆疊？
+Delete {d0} items? ⇒ 刪除 {0} 個項目？
+Image Format ⇒ 影像格式
+More Options ⇒ 更多選項
+{d0} artworks ⇒ {0} 件作品
+1 artwork ⇒ 1 件作品
+Picked ⇒ 已選取
+Screen Size ⇒ 螢幕尺寸
+Clipboard ⇒ 剪貼簿
+Start Gallery Recovery ⇒ 開始圖庫復原
+Gallery Recovery ⇒ 圖庫復原
+Looking for lost or corrupted artworks ⇒ 正在尋找遺失或損毀的作品
+Recovered Artworks ⇒ 復原的作品
+Good ⇒ 良好
+Better ⇒ 較佳
+Best ⇒ 最佳
+PDF quality ⇒ PDF 品質
+
+# 自訂畫布
+Custom Canvas ⇒ 自訂畫布
+Backspace ⇒ 退格
+Millimeters ⇒ 公釐
+Centimeters ⇒ 公分
+Inches ⇒ 英吋
+Pixels ⇒ 像素
+MM ⇒ 公釐
+CM ⇒ 公分
+IN ⇒ 英吋
+PX ⇒ 像素
+Width ⇒ 寬度
+Time-lapse settings ⇒ 縮時設定
+Canvas properties ⇒ 畫布屬性
+Low quality ⇒ 低品質
+Good quality ⇒ 良好品質
+Studio quality ⇒ 工作室品質
+Lossless ⇒ 無損
+Low ⇒ 低
+Studio ⇒ 工作室
+Square ⇒ 正方形
+Comic ⇒ 漫畫
+4 × 6 Photo ⇒ 4 × 6 相片
+Poster ⇒ 海報
+Screen size ⇒ 螢幕尺寸
+
+# 裁切與調整大小
+Aspect lock ⇒ 鎖定長寬比
+Resample canvas ⇒ 重新取樣畫布
+
+# 繪圖指引
+Drawing Guides ⇒ 繪圖指引
+Tap to create vanishing points ⇒ 點一下以建立消失點
+Length ⇒ 長度
+2D Grid ⇒ 2D 網格
+Isometric ⇒ 等距
+Symmetry ⇒ 對稱
+Thickness ⇒ 粗細
+Grid size ⇒ 網格大小
+Guide Options ⇒ 指引選項
+Vertical ⇒ 垂直
+Horizontal ⇒ 水平
+Quadrant ⇒ 象限
+Radial ⇒ 放射狀
+Rotational Symmetry ⇒ 旋轉對稱
+Guides ⇒ 指引
+
+# 參照
+Import Image ⇒ 匯入影像
+Another reference window ⇒ 另一個參照視窗
+
+# 光源工作室
+Lighting Studio ⇒ 光源工作室
+Add Light ⇒ 加入光源
+Environment ⇒ 環境
+Light Settings ⇒ 光源設定
+Intensity ⇒ 強度
+Exposure ⇒ 曝光
+Coast ⇒ 海岸
+Auditorium ⇒ 禮堂
+City ⇒ 城市
+Nightlife ⇒ 夜生活
+Portside ⇒ 港邊
+Sunrise ⇒ 日出
+Beach ⇒ 海灘
+Mountain ⇒ 山區
+Daytime ⇒ 白天
+
+# 浮動面板與版面
+Fold ⇒ 摺疊
+Pin to Top ⇒ 固定在最上層
+Reset Position ⇒ 重設位置
+Open All ⇒ 全部展開
+Collapse All ⇒ 全部收合
+{0}, folded ⇒ {~0}（已摺疊）
+Save Layout ⇒ 儲存版面
+Rename Layout ⇒ 重新命名版面
+Layouts ⇒ 版面
+Layout ⇒ 版面
+Layout {d0} ⇒ 版面 {0}
+Show Hidden ⇒ 顯示隱藏項目
+Tool Belt ⇒ 工具腰帶
+
+# 縮時
+Nothing recorded yet ⇒ 還沒有錄製任何內容
+
+# 速選選單
+QuickMenu ⇒ 速選選單
+QuickMenu {d0} ⇒ 速選選單 {0}
+Set Action ⇒ 設定動作
+QuickShape ⇒ 速創形狀
+No Action ⇒ 無動作
+Actual size ⇒ 實際大小
+Delete layer ⇒ 刪除圖層
+Duplicate layer ⇒ 建立圖層複本
+Fit canvas ⇒ 縮放畫布至螢幕大小
+Full screen ⇒ 全螢幕
+Full Screen ⇒ 全螢幕
+Isometric Guide visibility ⇒ 等距指引可見度
+Layer opacity ⇒ 圖層不透明度
+Layer visibility ⇒ 圖層可見度
+Open Adjustments ⇒ 開啟調整
+Open Color panel ⇒ 開啟顏色面板
+Open Layers panel ⇒ 開啟圖層面板
+Perspective Guide visibility ⇒ 透視指引可見度
+Previous brush ⇒ 前一個筆刷
+Previous color ⇒ 前一個顏色
+QuickShape stroke ⇒ 速創形狀筆觸
+Select brush ⇒ 選擇筆刷
+Select layer contents ⇒ 選取圖層內容
+Selection tool ⇒ 選取工具
+Single touch move ⇒ 單指移動
+Single touch zoom ⇒ 單指縮放
+Symmetry Guide visibility ⇒ 對稱指引可見度
+Transform tool ⇒ 變形工具
+Brush Pressure Slider ⇒ 筆刷壓力滑桿
+
+# 擴充功能紋理庫
+Add a picture ⇒ 加入圖片
+Delete this picture? ⇒ 刪除此圖片？
+It goes from the plugin's textures. ⇒ 這張圖片會從擴充功能的紋理中移除。

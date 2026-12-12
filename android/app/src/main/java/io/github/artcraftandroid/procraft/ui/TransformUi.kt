@@ -29,7 +29,7 @@ import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
@@ -437,7 +437,7 @@ internal fun ToolbarButton(
     val drawn = iconSize * fit.iconScale
     Box(Modifier.size(width, ButtonHeight).then(if (enabled) Modifier.tap(onClick) else Modifier)) {
         // icons centred 30 below the top, labels' capitals 50 below it
-        Icon(icon, contentDescription = if (fit.names) null else label, tint = tint, modifier = Modifier.align(Alignment.TopCenter).offset(y = 30.dp - drawn / 2).requiredSize(drawn))
+        Icon(icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(if (fit.names) null else label), tint = tint, modifier = Modifier.align(Alignment.TopCenter).offset(y = 30.dp - drawn / 2).requiredSize(drawn))
         if (fit.names) Text(
             label,
             color = if (enabled) ButtonText else ButtonDimmed,

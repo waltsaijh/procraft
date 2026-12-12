@@ -24,7 +24,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -158,7 +158,7 @@ fun GuideEditor(vm: CanvasViewModel) {
                 }
                 Spacer(Modifier.width(13.dp))
                 Box(Modifier.size(44.dp).clip(CircleShape).background(GuideDone).tap { vm.closeGuideEditor(keep = true) }, contentAlignment = Alignment.Center) {
-                    Icon(PcIcons.DoneTick, contentDescription = "Done", tint = Color.White, modifier = Modifier.requiredSize(40.dp))
+                    Icon(PcIcons.DoneTick, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Done"), tint = Color.White, modifier = Modifier.requiredSize(40.dp))
                 }
             }
         }

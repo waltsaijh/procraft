@@ -41,7 +41,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TextField
 import androidx.compose.runtime.Composable
@@ -920,7 +920,7 @@ private fun GalleryHeader(
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Box(Modifier.width(40.dp), contentAlignment = Alignment.Center) {
-                        Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = ink, modifier = Modifier.size(28.dp))
+                        Icon(PcIcons.ChevronLeft, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Back"), tint = ink, modifier = Modifier.size(28.dp))
                     }
                     GalleryTitle(name, ink, fit, Modifier)
                 }
@@ -955,7 +955,7 @@ private fun GalleryHeader(
             }
             Box(Modifier.padding(start = 12.dp).size(44.dp, 45.dp).clickable(onClick = onNew), contentAlignment = Alignment.Center) {
                 Box(Modifier.size(42.dp).clip(CircleShape).background(Pc.Capsule).border(1.dp, Pc.CapsuleEdge, CircleShape))
-                Icon(PcIcons.Add, contentDescription = "New canvas", tint = Pc.GalleryText, modifier = Modifier.requiredSize(40.dp))
+                Icon(PcIcons.Add, contentDescription = io.github.artcraftandroid.procraft.zh.zh("New canvas"), tint = Pc.GalleryText, modifier = Modifier.requiredSize(40.dp))
             }
         }
     }
@@ -980,7 +980,7 @@ private fun GalleryTitle(text: String, ink: Color, fit: io.github.artcraftandroi
 @Composable
 private fun CapsuleLabel(b: io.github.artcraftandroid.procraft.core.GalleryButton, fit: io.github.artcraftandroid.procraft.core.GalleryHeaderFit, ink: Color) {
     if (b.action == GalleryAction.MORE && fit.buttons.size == 1) {
-        Icon(PcIcons.More, contentDescription = b.label, tint = ink, modifier = Modifier.size(24.dp))
+        Icon(PcIcons.More, contentDescription = io.github.artcraftandroid.procraft.zh.zh(b.label), tint = ink, modifier = Modifier.size(24.dp))
     } else {
         Text(b.label, color = ink, fontSize = 16.sp)
     }
@@ -1030,7 +1030,7 @@ private fun SelectHeader(
                 }
             }
             Box(Modifier.padding(start = 13.dp).size(44.dp, 45.dp).clip(CircleShape).background(Pc.tinted(Color(0xFF0190FF))).clickable(onClick = onDone), contentAlignment = Alignment.Center) {
-                Icon(PcIcons.DoneTick, contentDescription = "Done", tint = Color.White, modifier = Modifier.requiredSize(40.dp))
+                Icon(PcIcons.DoneTick, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Done"), tint = Color.White, modifier = Modifier.requiredSize(40.dp))
             }
         }
     }
@@ -1686,7 +1686,7 @@ private fun ArtworkPreview(list: List<Artwork>, version: Int, start: Int, playin
                     contentAlignment = Alignment.Center,
                 ) {
                     Box(Modifier.size(23.5.dp).clip(CircleShape).background(PreviewClose), contentAlignment = Alignment.Center) {
-                        Icon(PcIcons.Cross, contentDescription = "Close", tint = Color.Black, modifier = Modifier.size(15.dp))
+                        Icon(PcIcons.Cross, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Close"), tint = Color.Black, modifier = Modifier.size(15.dp))
                     }
                 }
                 PreviewArrow(left = true, Modifier.align(Alignment.CenterStart)) { if (index > 0) index-- }
@@ -1811,7 +1811,7 @@ private fun ThumbnailImage(image: ImageBitmap, name: String, scale: ContentScale
     val painter = remember(image, filter) { androidx.compose.ui.graphics.painter.BitmapPainter(image, filterQuality = filter) }
     Image(
         painter,
-        contentDescription = name,
+        contentDescription = io.github.artcraftandroid.procraft.zh.zh(name),
         contentScale = scale,
         modifier = Modifier.fillMaxSize().onSizeChanged {
             // fitted, as wide as the box lets its height
@@ -1881,7 +1881,7 @@ private fun Thumbnail(a: Artwork, version: Int, chosen: Boolean? = null, wash: B
                     .then(if (chosen) Modifier else Modifier.border(1.dp, Color(0xFFCCCCCC), CircleShape)),
                 contentAlignment = Alignment.Center,
             ) {
-                if (chosen) Icon(PcIcons.MenuTick, contentDescription = "Picked", tint = Color.White, modifier = Modifier.size(10.dp))
+                if (chosen) Icon(PcIcons.MenuTick, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Picked"), tint = Color.White, modifier = Modifier.size(10.dp))
             }
         }
     }

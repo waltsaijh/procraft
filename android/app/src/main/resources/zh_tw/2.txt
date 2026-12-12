@@ -1,0 +1,344 @@
+# 第 2 部分：圖層、混合模式、調整、選取、變形、顏色
+
+# 圖層
+Layer ⇒ 圖層
+Layer {d0} ⇒ 圖層 {0}
+New layer ⇒ 新圖層
+New group ⇒ 新群組
+Background ⇒ 背景
+Background color ⇒ 背景顏色
+Background hidden ⇒ 隱藏背景
+Foreground ⇒ 前景
+Select ⇒ 選取
+Fill Layer ⇒ 填充圖層
+Fill layer ⇒ 填充圖層
+Clear Layer ⇒ 清除圖層
+Clear layer ⇒ 清除圖層
+Alpha Lock ⇒ 鎖定透明像素
+Alpha Lock is on ⇒ 鎖定透明像素已開啟
+Mask ⇒ 遮色片
+Layer Mask ⇒ 圖層遮色片
+Clipping Mask ⇒ 剪裁遮色片
+Invert ⇒ 反轉
+Drawing Assist ⇒ 輔助繪圖
+Assisted Drawing ⇒ 輔助繪圖
+Recolour ⇒ 重新上色
+Recolor ⇒ 重新上色
+Apply Brush ⇒ 套用筆刷
+Edit Text ⇒ 編輯文字
+Rasterize ⇒ 點陣化
+Merge Down ⇒ 向下合併
+Merge down ⇒ 向下合併
+Combine Down ⇒ 向下組合
+Merge Mask ⇒ 合併遮色片
+Ungroup ⇒ 取消群組
+Flatten ⇒ 合併為單一圖層
+Lock layer ⇒ 鎖定圖層
+Unlock layer ⇒ 解鎖圖層
+Lock Layer Group ⇒ 鎖定圖層群組
+Unlock Layer Group ⇒ 解鎖圖層群組
+Show layer ⇒ 顯示圖層
+Hide layer ⇒ 隱藏圖層
+Toggle visibility ⇒ 切換可見度
+Solo visibility ⇒ 單獨顯示
+Page ⇒ 頁面
+Frame ⇒ 影格
+Page {d0} ⇒ 頁面 {0}
+Frame {d0} ⇒ 影格 {0}
+Shared ⇒ 共用
+Clipped ⇒ 已剪裁
+Assisted ⇒ 輔助
+Assisted Reference ⇒ 輔助參照
+{0} Reference ⇒ {~0}參照
+Private ⇒ 私密
+Channels ⇒ 色版
+Locked layer selection ⇒ 選取範圍包含已鎖定的圖層
+A locked layer can’t be deleted. Unlock it first. ⇒ 無法刪除鎖定的圖層，請先解鎖。
+Delete these layers? ⇒ 刪除這些圖層？
+Undo brings them back. ⇒ 點選「還原」即可找回這些圖層。
+Filter Layer ⇒ 濾鏡圖層
+Filter Settings ⇒ 濾鏡設定
+Layer is locked ⇒ 圖層已鎖定
+Layer is hidden ⇒ 圖層已隱藏
+Group is empty ⇒ 群組是空的
+Mesh is hidden ⇒ 網格已隱藏
+Mesh is locked ⇒ 網格已鎖定
+Group is hidden ⇒ 群組已隱藏
+Group is selected ⇒ 已選取群組
+Several layers are chosen ⇒ 已選取多個圖層
+“{0}” can't be changed while it is locked. ⇒ 「{0}」鎖定時無法更改。
+“{0}” holds no layers to change. ⇒ 「{0}」中沒有可更改的圖層。
+“{0}” is a group: choose one of the layers in it. ⇒ 「{0}」是群組，請選取其中一個圖層。
+This works on one layer at a time: choose just one. ⇒ 一次只能處理一個圖層，請只選取一個圖層。
+“{0}” can't be painted while it is hidden. ⇒ 「{0}」隱藏時無法繪畫。
+“{0}” can't be painted while it is locked. ⇒ 「{0}」鎖定時無法繪畫。
+“{0}” can't be liquified while its alpha is locked. ⇒ 「{0}」已鎖定透明像素，無法套用液化效果。
+“{0}” can't be changed while its layer is hidden. ⇒ 「{0}」所在的圖層隱藏時無法更改。
+“{0}” can't be changed while its group is hidden. ⇒ 「{0}」所在的群組隱藏時無法更改。
+“{0}” can't be changed while a layer in it is hidden. ⇒ 「{0}」中有隱藏的圖層，無法更改。
+“{0}” can't be changed while another layer is shown alone. ⇒ 有其他圖層單獨顯示時，無法更改「{0}」。
+“{0}” can't be changed while it is hidden. ⇒ 「{0}」隱藏時無法更改。
+Open Layers ⇒ 開啟圖層面板
+Delete shared layer? ⇒ 刪除共用圖層？
+“{0}” is on every mesh of this texture set. ⇒ 此紋理組的所有網格都共用「{0}」。
+Unsupported model features ⇒ 不支援的模型功能
+Painting on this model may not go as expected because of: ⇒ 在此模型上繪畫可能不如預期，原因如下：
+Overlapping UV Coordinates ⇒ UV 座標重疊
+Repeating Textures ⇒ 重複紋理
+Base Layer ⇒ 基礎圖層
+Texture Set {d0} ⇒ 紋理組 {0}
+Hide Submesh ⇒ 隱藏子網格
+Show Submesh ⇒ 顯示子網格
+Lock mesh ⇒ 鎖定網格
+Unlock mesh ⇒ 解鎖網格
+Hide Texture Set ⇒ 隱藏紋理組
+Show Texture Set ⇒ 顯示紋理組
+Lock Texture Set ⇒ 鎖定紋理組
+Unlock Texture Set ⇒ 解鎖紋理組
+Replace Material Map Content ⇒ 取代材質貼圖內容
+Model ⇒ 模型
+Material ⇒ 材質
+
+# 混合模式
+Multiply ⇒ 色彩增值
+Darken ⇒ 變暗
+Shade ⇒ 陰影
+Color Burn ⇒ 加深顏色
+Linear Burn ⇒ 線性加深
+Darker Color ⇒ 顏色變暗
+Lighten ⇒ 變亮
+Color Dodge ⇒ 加亮顏色
+Lighter Color ⇒ 顏色變亮
+Overlay ⇒ 覆蓋
+Soft Light ⇒ 柔光
+Hard Light ⇒ 實光
+Vivid Light ⇒ 強烈光源
+Linear Light ⇒ 線性光源
+Pin Light ⇒ 小光源
+Hard Mix ⇒ 實色疊印混合
+Difference ⇒ 差異化
+Exclusion ⇒ 排除
+Subtract ⇒ 減去
+Divide ⇒ 分割
+Hue ⇒ 色相
+Saturation ⇒ 飽和度
+Brightness ⇒ 亮度
+Luminosity ⇒ 明度
+Behind ⇒ 背後
+Height ⇒ 高度
+Linear Height ⇒ 線性高度
+N ⇒ N
+
+# 調整
+Adjustment ⇒ 調整
+Hue, Saturation, Brightness ⇒ 色相、飽和度、亮度
+Color Balance ⇒ 色彩平衡
+Curves ⇒ 曲線
+Gradient Map ⇒ 漸層對應
+Gradient Library ⇒ 漸層庫
+New gradient ⇒ 新漸層
+Gradient ⇒ 漸層
+Gaussian Blur ⇒ 高斯模糊
+Motion Blur ⇒ 動態模糊
+Perspective Blur ⇒ 透視模糊
+Noise ⇒ 雜訊
+Sharpen ⇒ 銳利化
+Bloom ⇒ 泛光
+Glitch ⇒ 故障
+Halftone ⇒ 半色調
+Chromatic Aberration ⇒ 色差
+Liquify ⇒ 液化
+Liquify Mode ⇒ 液化模式
+Clone ⇒ 仿製
+Plugin ⇒ 擴充功能
+Adjust ⇒ 調整
+Cyan ⇒ 青色
+Red ⇒ 紅色
+Magenta ⇒ 洋紅色
+Green ⇒ 綠色
+Yellow ⇒ 黃色
+Blue ⇒ 藍色
+Shadows ⇒ 陰影
+Midtones ⇒ 中間調
+Highlights ⇒ 亮部
+Gamma ⇒ 伽瑪
+Alpha ⇒ Alpha
+Push ⇒ 推
+Twirl Right ⇒ 向右扭轉
+Twirl Left ⇒ 向左扭轉
+Pinch ⇒ 捏合
+Crystals ⇒ 晶體
+Edge ⇒ 邊緣
+Reconstruct ⇒ 重建
+Strength ⇒ 強度
+Max ⇒ 最大
+Min ⇒ 最小
+Amount ⇒ 數量
+Pressure ⇒ 壓力
+Distortion ⇒ 扭曲
+Momentum ⇒ 動量
+Pencil ⇒ 鉛筆
+Flood ⇒ 填滿
+Artifact ⇒ 失真
+Wave ⇒ 波形
+Signal ⇒ 訊號
+Diverge ⇒ 發散
+Block Size ⇒ 區塊大小
+Zoom ⇒ 縮放
+Amplitude ⇒ 振幅
+Frequency ⇒ 頻率
+Red shift ⇒ 紅色偏移
+Green shift ⇒ 綠色偏移
+Blue shift ⇒ 藍色偏移
+Clouds ⇒ 雲彩
+Billows ⇒ 波濤
+Ridges ⇒ 山脊
+Scale ⇒ 比例
+Octaves ⇒ 倍頻層數
+Turbulence ⇒ 擾動
+Channel ⇒ 色版
+Additive ⇒ 加色
+Single ⇒ 單一
+Multi ⇒ 多重
+Transition ⇒ 過渡
+Burn ⇒ 加深
+Full Color ⇒ 全彩
+Screen Print ⇒ 網版印刷
+Newspaper ⇒ 報紙
+Positional ⇒ 位置
+Directional ⇒ 方向
+Perspective ⇒ 透視
+Displace ⇒ 置換
+Fall off ⇒ 衰減
+Blur ⇒ 模糊
+Transparency ⇒ 透明度
+Line ⇒ 直線
+Polyline ⇒ 折線
+Arc ⇒ 弧線
+Curve ⇒ 曲線
+Circle ⇒ 圓形
+Ellipse ⇒ 橢圓
+Triangle ⇒ 三角形
+Equilateral ⇒ 正三角形
+Quadrilateral ⇒ 四邊形
+Rectangle ⇒ 矩形
+Square ⇒ 正方形
+Lasso fill ⇒ 套索填充
+Push the adjustment ⇒ 推動調整
+
+# 選取
+Automatic ⇒ 自動
+Freehand ⇒ 手繪
+Automatic Selection ⇒ 自動選取
+Feather ⇒ 羽化
+Save & Load ⇒ 儲存並載入
+Color Fill ⇒ 顏色填充
+X-Ray ⇒ X 光
+Selections ⇒ 選取範圍
+Save new selection ⇒ 儲存新的選取範圍
+Selection {d0} ⇒ 選取範圍 {0}
+Selection Threshold {0} ⇒ 選取臨界值 {0}
+Deselect ⇒ 取消選取
+Copy & Paste ⇒ 複製並貼上
+Cut & Paste ⇒ 剪下並貼上
+Copy All ⇒ 全部複製
+From selection ⇒ 來自選取範圍
+Inserted Image ⇒ 插入的影像
+Imported Image ⇒ 匯入的影像
+
+# 變形
+Freeform ⇒ 自由變形
+Uniform ⇒ 等比例縮放
+Distort ⇒ 扭曲
+Warp ⇒ 彎曲
+Advanced Mesh ⇒ 進階網格
+Snapping ⇒ 貼齊
+Magnetics ⇒ 磁性
+Distance ⇒ 距離
+Velocity ⇒ 速度
+Flip Horizontal ⇒ 水平翻轉
+Flip Vertical ⇒ 垂直翻轉
+Flip horizontally ⇒ 水平翻轉
+Flip vertically ⇒ 垂直翻轉
+Rotate 45° ⇒ 旋轉 45°
+Fit to Canvas ⇒ 縮放至畫布大小
+Fit to Screen ⇒ 縮放至螢幕大小
+Interpolation ⇒ 插值
+Nearest ⇒ 最近鄰
+Nearest Neighbor ⇒ 最近鄰
+Bilinear ⇒ 雙線性
+Bicubic ⇒ 雙立方
+Angle ⇒ 角度
+Link ⇒ 連結
+Rasterize the text to transform it ⇒ 請先將文字點陣化再變形
+Rasterize the layer to transform it ⇒ 請先將圖層點陣化再變形
+Nothing is selected on this layer ⇒ 此圖層沒有選取任何內容
+This group is empty ⇒ 此群組是空的
+This layer is empty ⇒ 此圖層是空的
+The transform was cancelled because its off-canvas paint could not be kept. ⇒ 無法保留畫布外的內容，已取消變形。
+
+# 顏色
+Disc ⇒ 色盤
+Classic ⇒ 經典
+Harmony ⇒ 調和
+Value ⇒ 數值
+Palettes ⇒ 調色盤
+Palette ⇒ 調色盤
+Complementary ⇒ 互補色
+Split Complementary ⇒ 分裂互補色
+Analogous ⇒ 類似色
+Triadic ⇒ 三角配色
+Tetradic ⇒ 四角配色
+History ⇒ 歷史記錄
+Color history ⇒ 顏色歷史記錄
+Clear history ⇒ 清除歷史記錄
+Active palette ⇒ 目前的調色盤
+Set as active ⇒ 設為目前的調色盤
+Compact ⇒ 精簡
+Cards ⇒ 卡片
+New palette ⇒ 新調色盤
+Create new palette ⇒ 建立調色盤
+New from camera ⇒ 從相機新增
+New from file ⇒ 從檔案新增
+New from photos ⇒ 從照片新增
+Restore example palettes ⇒ 恢復範例調色盤
+Hexadecimal ⇒ 十六進位
+Untitled Palette ⇒ 未命名調色盤
+Imported Palette ⇒ 匯入的調色盤
+Palette from image ⇒ 從影像建立的調色盤
+Swap the colours ⇒ 交換顏色
+ColorDrop ⇒ 快速填色
+Continue filling ⇒ 繼續填色
+Threshold {0} ⇒ 臨界值 {0}
+Eyedropper ⇒ 滴管
+Picking color from reference ⇒ 從參照影像取色
+Picking color from canvas ⇒ 從畫布取色
+White ⇒ 白色
+Light Gray ⇒ 淺灰色
+Gray ⇒ 灰色
+Grey ⇒ 灰色
+Dark Gray ⇒ 深灰色
+Black ⇒ 黑色
+Red Orange ⇒ 紅橙色
+Orange ⇒ 橙色
+Yellow Orange ⇒ 黃橙色
+Yellow Green ⇒ 黃綠色
+Green Cyan ⇒ 青綠色
+Sky Blue ⇒ 天藍色
+Violet ⇒ 紫羅蘭色
+Purple ⇒ 紫色
+Magenta Pink ⇒ 偏洋紅的粉紅色
+Pink ⇒ 粉紅色
+Pink Red ⇒ 偏紅的粉紅色
+Grayish {0} ⇒ 灰調{~0}
+Dark {0} ⇒ 深{~0}
+Light {0} ⇒ 淺{~0}
+Ember ⇒ 餘燼
+Glacier ⇒ 冰河
+Moss ⇒ 青苔
+Citrus ⇒ 柑橘
+Graphite ⇒ 石墨
+Lagoon ⇒ 潟湖
+Cream ⇒ 奶油色
+Ivory ⇒ 象牙色
+Kraft ⇒ 牛皮紙色

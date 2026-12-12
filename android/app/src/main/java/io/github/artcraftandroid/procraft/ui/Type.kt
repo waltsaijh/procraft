@@ -62,7 +62,14 @@ fun ProCraftTheme(interfaceSize: Float = 1f, clear: Clearance = Clearance(), con
             Font("fonts/Inter-SemiBold.ttf", assets, FontWeight.SemiBold),
             Font("fonts/Inter-Bold.ttf", assets, FontWeight.Bold),
         )
-        TextStyle(fontFamily = family, letterSpacing = TRACKING.em, platformStyle = PlatformTextStyle(includeFontPadding = false))
+        // Inter has no Chinese: the system's font draws it, in its Traditional Chinese (Taiwan) forms
+        // whatever the device's language (else Simplified or Japanese ones, punctuation sat low)
+        TextStyle(
+            fontFamily = family,
+            letterSpacing = TRACKING.em,
+            localeList = io.github.artcraftandroid.procraft.zh.ZH_TW,
+            platformStyle = PlatformTextStyle(includeFontPadding = false),
+        )
     }
     val typography = remember(text) {
         val t = Typography()

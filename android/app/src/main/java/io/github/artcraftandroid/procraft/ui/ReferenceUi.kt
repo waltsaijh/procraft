@@ -35,7 +35,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.Alignment
@@ -220,14 +220,14 @@ private fun ReferenceWindowContent(vm: CanvasViewModel, w: CanvasViewModel.Refer
                                 .clickable { vm.addReferenceWindow(w) },
                             contentAlignment = Alignment.Center,
                         ) {
-                            Icon(PcIcons.Add, contentDescription = "Another reference window", tint = CloseInk, modifier = Modifier.size(28.dp))
+                            Icon(PcIcons.Add, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Another reference window"), tint = CloseInk, modifier = Modifier.size(28.dp))
                         }
                     }
                     Box(
                         Modifier.size(43.dp).clip(CircleShape).background(CloseFill).border(1.dp, CloseEdge, CircleShape).clickable { vm.closeReferenceWindow(w) },
                         contentAlignment = Alignment.Center,
                     ) {
-                        Icon(PcIcons.Cross, contentDescription = "Close", tint = CloseInk, modifier = Modifier.size(20.dp))
+                        Icon(PcIcons.Cross, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Close"), tint = CloseInk, modifier = Modifier.size(20.dp))
                     }
                 }
             }

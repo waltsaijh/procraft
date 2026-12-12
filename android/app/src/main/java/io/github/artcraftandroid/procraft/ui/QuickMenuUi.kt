@@ -52,7 +52,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -556,7 +556,7 @@ private fun ActionPicker(
             verticalAlignment = Alignment.Top,
         ) {
             if (back != null) {
-                Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = PickerTitleInk, modifier = Modifier.size(24.dp))
+                Icon(PcIcons.ChevronLeft, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Back"), tint = PickerTitleInk, modifier = Modifier.size(24.dp))
                 Spacer(Modifier.width(4.dp))
             }
             Text(title, color = PickerTitleInk, fontSize = 19.3.sp, fontWeight = FontWeight.Bold, maxLines = 1)

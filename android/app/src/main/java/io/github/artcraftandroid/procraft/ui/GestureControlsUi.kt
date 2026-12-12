@@ -24,7 +24,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -179,7 +179,7 @@ fun GestureControls(vm: CanvasViewModel) {
                         contentAlignment = Alignment.Center,
                     ) {
                         // each drawn in a padded frame, fitted 37 across
-                        Icon(icon(p), contentDescription = p.title, tint = if (chosen) Color.White else RailIdle, modifier = Modifier.requiredSize(37.dp))
+                        Icon(icon(p), contentDescription = io.github.artcraftandroid.procraft.zh.zh(p.title), tint = if (chosen) Color.White else RailIdle, modifier = Modifier.requiredSize(37.dp))
                     }
                     Spacer(Modifier.height(3.dp))
                 }
@@ -197,7 +197,7 @@ fun GestureControls(vm: CanvasViewModel) {
             Modifier.align(Alignment.TopEnd).padding(top = 20.dp, end = 20.dp).size(44.dp, 45.dp).clip(CircleShape).background(DoneBlue).clickable { vm.gestureControlsOpen = false },
             contentAlignment = Alignment.Center,
         ) {
-            Icon(PcIcons.DoneTick, contentDescription = "Done", tint = Color.White, modifier = Modifier.requiredSize(40.dp))
+            Icon(PcIcons.DoneTick, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Done"), tint = Color.White, modifier = Modifier.requiredSize(40.dp))
         }
         Column(Modifier.padding(start = if (wide) WideContentStart else 105.dp, end = if (wide) WideContentEnd else 24.dp, top = 100.dp).kineticVerticalScroll(rememberScrollState())) {
             Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(25.dp)).background(CardFill)) {

@@ -173,6 +173,9 @@ android {
             applicationIdSuffix = ".debug"
         }
         release {
+            // this fork's Traditional Chinese build sits beside the released app: its own package,
+            // signed with its own key, updated from the fork's releases
+            applicationIdSuffix = ".zhtw"
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")

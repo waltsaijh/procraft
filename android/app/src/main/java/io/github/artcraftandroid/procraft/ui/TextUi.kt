@@ -30,7 +30,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -463,7 +463,7 @@ private fun TextStyleSheet(vm: CanvasViewModel, info: TextInfo) {
             }
             Spacer(Modifier.width(13.dp))
             Box(Modifier.size(44.dp, 45.dp).clip(CircleShape).background(DoneBlue).clickable { vm.endText(true) }, contentAlignment = Alignment.Center) {
-                Icon(PcIcons.DoneTick, contentDescription = "Done", tint = Color.White, modifier = Modifier.requiredSize(40.dp))
+                Icon(PcIcons.DoneTick, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Done"), tint = Color.White, modifier = Modifier.requiredSize(40.dp))
             }
         }
         // wide (landscape), the four cards side by side; narrow, Typeface or Design, switched below
@@ -620,7 +620,7 @@ private fun AttributesCard(vm: CanvasViewModel, info: TextInfo, modifier: Modifi
 private fun SheetIcon(icon: ImageVector, label: String, modifier: Modifier, iconSize: Dp, onClick: () -> Unit) {
     Box(modifier.clip(RoundedCornerShape(10.dp)).clickable(onClick = onClick), contentAlignment = Alignment.Center) {
         // drawn in a padded frame, shown [iconSize] across
-        Icon(icon, contentDescription = label, tint = CapsuleInk, modifier = Modifier.requiredSize(iconSize))
+        Icon(icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(label), tint = CapsuleInk, modifier = Modifier.requiredSize(iconSize))
     }
 }
 
@@ -651,7 +651,7 @@ private fun Attribute(icon: ImageVector, label: String, on: Boolean, modifier: M
         modifier.height(tall).clip(RoundedCornerShape(8.dp)).background(if (on) Pc.Accent else ButtonFill).clickable(onClick = onClick),
         contentAlignment = Alignment.Center,
     ) {
-        Icon(icon, contentDescription = label, tint = if (on) Color.White else SheetInk, modifier = Modifier.requiredSize(iconSize))
+        Icon(icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(label), tint = if (on) Color.White else SheetInk, modifier = Modifier.requiredSize(iconSize))
     }
 }
 

@@ -41,7 +41,7 @@ import kotlinx.coroutines.flow.first
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -463,7 +463,7 @@ fun BrushLibrary(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier,
                         Text("Delete", color = SwipeInk, fontSize = 15.sp, maxLines = 1)
                     }
                 } else Box(Modifier.padding(top = 12.dp).size(41.dp, 40.dp).clickable { adding = true }, contentAlignment = Alignment.Center) {
-                    Icon(PcIcons.PlusMedium, contentDescription = "Add", tint = Pc.PanelGlyph, modifier = Modifier.requiredSize(41.dp))
+                    Icon(PcIcons.PlusMedium, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Add"), tint = Pc.PanelGlyph, modifier = Modifier.requiredSize(41.dp))
                     // hangs below the plus, their right edges in line
                     LibraryMenu(adding, androidx.compose.ui.graphics.TransformOrigin(1f, 0f), MenuPlace { a, size -> IntOffset(a.right - size.width, a.bottom) }, onDismiss = { adding = false }, overPanel = true) {
                         // the Recent set holds no brushes of its own to add one to
@@ -724,7 +724,7 @@ fun BrushLibrary(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier,
                                             },
                                             contentAlignment = Alignment.Center,
                                         ) {
-                                            Icon(PcIcons.SetIcons[k], contentDescription = PcIcons.SetIconNames[k], tint = Color.White, modifier = Modifier.requiredSize(40.dp))
+                                            Icon(PcIcons.SetIcons[k], contentDescription = io.github.artcraftandroid.procraft.zh.zh(PcIcons.SetIconNames[k]), tint = Color.White, modifier = Modifier.requiredSize(40.dp))
                                         }
                                     }
                                 }
@@ -947,7 +947,7 @@ fun BrushLibrary(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier,
                                     // a pinned brush's mark, at the cell's top right
                                     if (pinned) {
                                         Icon(
-                                            PcIcons.PinMark, contentDescription = "Pinned", tint = if (selected) Color.White else Pc.PanelTitle,
+                                            PcIcons.PinMark, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Pinned"), tint = if (selected) Color.White else Pc.PanelTitle,
                                             modifier = Modifier.align(Alignment.TopEnd).padding(top = 12.5.dp, end = 11.dp).requiredSize(16.dp),
                                         )
                                     }
@@ -1496,7 +1496,7 @@ private fun LibrariesPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier, 
                 },
             ) {
                 Box(Modifier.padding(top = 12.dp).size(41.dp, 40.dp).clickable { adding = true }, contentAlignment = Alignment.Center) {
-                    Icon(PcIcons.PlusMedium, contentDescription = "Add", tint = Pc.PanelGlyph, modifier = Modifier.requiredSize(41.dp))
+                    Icon(PcIcons.PlusMedium, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Add"), tint = Pc.PanelGlyph, modifier = Modifier.requiredSize(41.dp))
                     LibraryMenu(adding, androidx.compose.ui.graphics.TransformOrigin(1f, 0f), MenuPlace { a, size -> IntOffset(a.right - size.width, a.bottom) }, onDismiss = { adding = false }, overPanel = true) {
                         if (showing) {
                             MenuItem(PcIcons.MenuNewLibrary, "Create new library") {

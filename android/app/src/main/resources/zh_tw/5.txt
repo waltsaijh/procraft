@@ -1,0 +1,412 @@
+# 第 5 部分：擴充功能
+
+# 擴充功能狀態與錯誤
+A plugin stopped. {0} ⇒ 有擴充功能停止了。{~0}
+Switched off: it took too long. ⇒ 已關閉：執行時間過長。
+Switched off: it crashed. ⇒ 已因當機而關閉。
+Switched off: it gave an answer that makes no sense. ⇒ 已關閉：無法解讀回傳的結果。
+Switched off: it asked for too much memory. ⇒ 已關閉：要求的記憶體過多。
+Switched off: it stopped the graphics driver. ⇒ 已關閉：導致圖形驅動程式停止運作。
+Switched off: it can't run on this device. ⇒ 已關閉：無法在這台裝置上執行。
+Can't run: its files don't hold up. ⇒ 無法執行：檔案不完整。
+Stopped: what it was doing was cancelled. ⇒ 已停止：正在進行的工作已取消。
+This filter's files don't hold up. ⇒ 此濾鏡的檔案不完整。
+The plugins' order couldn't be saved. ⇒ 無法儲存擴充功能的排列順序。
+This filter takes too long on a canvas this big. ⇒ 在這麼大的畫布上，此濾鏡執行時間過長。
+The canvas isn't ready for a filter yet. ⇒ 畫布還沒準備好套用濾鏡。
+A plugin's folder can't be reached. Pick the folder again on the plugin's card to keep using it. ⇒ 無法存取某個擴充功能資料夾。請到「擴充功能」頁面，在該擴充功能下重新選擇資料夾，才能繼續使用。
+The storage folder can't be reached. Pick the folder again on its card to keep using it. ⇒ 無法存取儲存資料夾。請到「擴充功能」頁面，在「儲存資料夾」下重新選擇資料夾，才能繼續使用。
+Waiting: {0} ⇒ 等待中：{~0}
+Working: {0}, {1}% ⇒ 處理中：{~0}，{1}%
+Working: {0} ⇒ 處理中：{~0}
+This isn't a ProCraft plugin. ⇒ 這不是 ProCraft 擴充功能。
+This isn't a {0} plugin. ⇒ 這不是 {0} 擴充功能。
+This plugin is too big to import. ⇒ 此擴充功能太大，無法匯入。
+This plugin file isn't safe to open. ⇒ 開啟此擴充功能檔案並不安全。
+This plugin's files don't match its list. ⇒ 此擴充功能的檔案與其檔案清單不符。
+This plugin file is damaged. ⇒ 此擴充功能檔案已損毀。
+This plugin describes itself wrongly. ⇒ 此擴充功能的描述資訊有誤。
+This plugin asks for permissions ProCraft doesn't give. ⇒ 此擴充功能要求的權限超出 ProCraft 可授予的範圍。
+This plugin's code can't run in ProCraft. ⇒ 此擴充功能的程式碼無法在 ProCraft 中執行。
+This plugin's code can't run in {0}. ⇒ 此擴充功能的程式碼無法在 {0} 中執行。
+This filter's code can't run in ProCraft. ⇒ 此濾鏡的程式碼無法在 ProCraft 中執行。
+This plugin needs a newer ProCraft. ⇒ 此擴充功能需要較新版本的 ProCraft。
+This plugin needs a newer {0}. ⇒ 此擴充功能需要較新版本的 {0}。
+This plugin isn't for ProCraft. ⇒ 此擴充功能不適用於 ProCraft。
+This plugin is made for another app, not {0}. ⇒ 此擴充功能適用於其他 App，不適用於 {0}。
+A newer version of this plugin is already imported. ⇒ 已經匯入較新版本的此擴充功能。
+Another plugin already holds a setting this one needs. ⇒ 另一個擴充功能已占用此擴充功能需要的設定。
+A plugin already here takes this one's place. ⇒ 已有其他擴充功能取代此擴充功能。
+This plugin couldn't be saved. ⇒ 無法儲存此擴充功能。
+This plugin's brushes can't be read. ⇒ 無法讀取此擴充筆刷。
+Version {0}\nPublisher: {1} (not checked)\n{2} ⇒ 版本 {0}\n發行者：{1}（未經驗證）\n{~2}
+Network ⇒ 網路
+Network: {0} ⇒ 網路：{0}
+Network: {0} and {d1} more ⇒ 網路：{0}，另有 {1} 個
+Platform ⇒ 平台
+Folder access ⇒ 資料夾存取權
+Restricted mode is on, so plugins from outside the app don't run. Turn it off at the top of this page to use this one. ⇒ 限制模式已開啟，只能執行內建的擴充功能。若要使用此擴充功能，請在本頁頂端關閉限制模式。
+Plugins can do anything ProCraft can do, including reading and changing your artworks, and use the internet once you let each one. Only turn on plugins from people you trust. ⇒ 擴充功能可以執行 ProCraft 的所有操作，包括讀取和修改你的作品。你也可以個別授權擴充功能連上網際網路。請只啟用來自可信任開發者的擴充功能。
+This plugin can do anything ProCraft can do, including reading and changing your artworks and reading and writing its own files, and it can use the internet once you let it. Only turn it on if you trust who made it. ⇒ 此擴充功能可以執行 ProCraft 的所有操作，包括讀取和修改你的作品，以及讀寫本身的檔案。經你允許後，它也能連上網際網路。請確認你信任開發者後再啟用。
+This plugin can do anything ProCraft can do, including reading and changing your artworks and reading and writing its own files, and it can use the internet once you let it. Only turn it on if you trust who made it. Restricted mode is on: turn it off on the Plugins page to use this plugin. ⇒ 此擴充功能可以執行 ProCraft 的所有操作，包括讀取和修改你的作品，以及讀寫本身的檔案。經你允許後，它也能連上網際網路。請確認你信任開發者後再啟用。限制模式已開啟。若要使用此擴充功能，請到「擴充功能」頁面關閉限制模式。
+{0} Restricted mode is on: turn it off on the Plugins page to use this plugin. ⇒ {~0}限制模式已開啟。若要使用此擴充功能，請到「擴充功能」頁面關閉限制模式。
+This plugin adds filters to Adjustments, which change only the layer you use them on. ⇒ 此擴充功能會在「調整」中加入濾鏡，只會改變你套用的圖層。
+This plugin adds a filter to Adjustments, which changes only the layer you use it on. ⇒ 此擴充功能會在「調整」中加入一個濾鏡，只會改變你套用的圖層。
+This plugin comes with a set of brushes, added to your brush library when you turn it on. ⇒ 此擴充功能附帶一組筆刷，開啟後會加入你的筆刷庫。
+It can read your artwork: its size, its layers and their pixels. ⇒ 它可以讀取作品的尺寸、圖層及各圖層的像素資料。
+It can change your artwork when you tap one of its actions: add layers, name and mark them, set how they show and paint on them, one step undo takes back. ⇒ 點選此擴充功能的動作後，它可以新增圖層、為圖層命名和加上標記、設定圖層的顯示方式，並在圖層上繪畫。還原一次即可撤銷這些變更。
+It can read and set the brush's colour, size and opacity, read your recent colours and brushes, and choose a brush. ⇒ 它可以讀取和設定筆刷的顏色、尺寸與不透明度，讀取你最近使用的顏色與筆刷，並選擇筆刷。
+It can show a short message. ⇒ 它可以顯示簡短的訊息。
+It can show a panel of its own when you tap one of its actions. ⇒ 點選此擴充功能的動作後，它可以顯示專屬面板。
+It can read and change the settings of brushes it draws, in a studio of its own. ⇒ 它可以在專屬的筆刷工作室中，讀取和修改由它繪製的筆刷設定。
+It can turn the canvas on the screen when you tap one of its actions. ⇒ 點選此擴充功能的動作後，它可以旋轉螢幕上的畫布。
+This plugin can change where your strokes land. ⇒ 此擴充功能可以改變筆觸落下的位置。
+This plugin can make the eyedropper read the current layer alone. ⇒ 此擴充功能可以讓滴管只從目前的圖層取色。
+This plugin can make the interface bigger or smaller. ⇒ 此擴充功能可以放大或縮小介面。
+This plugin can put what you paste into the current mask. ⇒ 此擴充功能可以將你貼上的內容放進目前的遮色片。
+This plugin can take parts out of a ColorDrop fill. ⇒ 此擴充功能可以讓「快速填色」略過部分區域。
+This plugin can make ColorDrop fill by every layer you see. ⇒ 此擴充功能可以讓「快速填色」依所有可見圖層判斷填色範圍。
+This plugin can change how many parts radial symmetry makes. ⇒ 此擴充功能可以更改放射狀對稱的分區數量。
+This plugin can hide the notice undo and redo show. ⇒ 此擴充功能可以隱藏還原與重做時顯示的提示。
+This plugin can change the interface's colours. ⇒ 此擴充功能可以更改介面的顏色。
+This plugin can keep panels open while you paint. ⇒ 此擴充功能可以讓面板在繪畫時保持開啟。
+This plugin can change the opacity of all the layers you've picked at once. ⇒ 此擴充功能可以一次更改所有已選取圖層的不透明度。
+This plugin can set a brush's settings at random in the brush studio. ⇒ 此擴充功能可以在筆刷工作室中隨機調整筆刷設定。
+This plugin can change how the colour panel's Classic picker looks. ⇒ 此擴充功能可以更改顏色面板「經典」選色器的外觀。
+This plugin can make QuickShape snap strokes to curves. ⇒ 此擴充功能可以讓速創形狀把筆觸變成曲線。
+This plugin can play a sound as you draw. ⇒ 此擴充功能可以在你繪畫時播放音效。
+This plugin can draw frames between your animation's frames. ⇒ 此擴充功能可以在動畫影格之間繪製補間影格。
+This plugin can draw the colour panel's Classic picker its own way. ⇒ 此擴充功能可以用自己的方式繪製顏色面板的「經典」選色器。
+This plugin can act on your artwork each time you finish a stroke. ⇒ 此擴充功能可以在你每畫完一筆時處理你的作品。
+This plugin can act on your artwork each time you add a layer. ⇒ 此擴充功能可以在你每次加入圖層時處理你的作品。
+This plugin can change what your keyboard's keys do. ⇒ 此擴充功能可以更改鍵盤按鍵的功能。
+This plugin can keep the interface clear of the status bar and the camera. ⇒ 此擴充功能可以讓介面避開狀態列和相機鏡頭。
+This plugin can add kinds of layer whose strokes it keeps, and draw them again. ⇒ 此擴充功能可以新增能保留並重繪筆觸的圖層類型。
+This plugin can read brush files and draw their brushes its own way. ⇒ 此擴充功能可以讀取筆刷檔案，並用自己的方式繪製其中的筆刷。
+This plugin can make parts of the interface bigger or smaller. ⇒ 此擴充功能可以放大或縮小介面的部分區域。
+This plugin can show the floating colour window with its picker alone. ⇒ 此擴充功能可以讓浮動顏色視窗只顯示選色器。
+This plugin can hide the notices shown when something is done. ⇒ 此擴充功能可以隱藏完成動作時顯示的提示。
+This plugin can let panels float in windows of their own. ⇒ 此擴充功能可以讓面板在各自的視窗中浮動。
+This plugin can keep two-finger gestures from turning the canvas. ⇒ 此擴充功能可以避免雙指手勢旋轉畫布。
+This plugin can change how the canvas looks on the screen, never the artwork. ⇒ 此擴充功能可以改變畫布在螢幕上的外觀，但絕不會更改作品本身。
+This plugin can give the canvas a paper that your strokes and its background show. ⇒ 此擴充功能可以為畫布加上紙張，讓筆觸與背景呈現紙紋。
+This plugin can let more than one Reference window be open. ⇒ 此擴充功能可以同時開啟多個參照視窗。
+This plugin can change how hard your strokes press, a finger's too. ⇒ 此擴充功能可以改變筆觸的壓力，手指繪畫時也一樣。
+This plugin can draw the brush library's sample strokes in another colour. ⇒ 此擴充功能可以用其他顏色繪製筆刷庫的範例筆觸。
+This plugin can show a colour on the rows of layers it has marked. ⇒ 此擴充功能可以在它標記的圖層列上顯示顏色。
+This plugin can show a picture you pick round the canvas. ⇒ 此擴充功能可以在畫布周圍顯示你選擇的圖片。
+This plugin can change how the side bar's sliders look. ⇒ 此擴充功能可以改變側邊欄滑桿的外觀。
+This plugin can make your strokes fill what they go round. ⇒ 此擴充功能可以讓筆觸填滿它所圍住的區域。
+This plugin can change how the colour panel's sliders and swatch work. ⇒ 此擴充功能可以改變顏色面板滑桿與色票的運作方式。
+This plugin can dim the layers but the one you're on, on the screen alone. ⇒ 此擴充功能可以在螢幕上調暗目前圖層以外的圖層。
+This plugin can snap, fold and dock the floating panels. ⇒ 此擴充功能可以讓浮動面板對齊、摺疊與停駐。
+This plugin can keep a copy of each artwork you save in a folder you pick. ⇒ 此擴充功能可以把你儲存的每件作品複製一份到你選擇的資料夾。
+This plugin can put the time-lapse videos you export in a folder you pick. ⇒ 此擴充功能可以把你匯出的縮時影片放到你選擇的資料夾。
+This plugin can bring artworks from a folder you pick into your gallery. ⇒ 此擴充功能可以將所選資料夾中的作品匯入圖庫。
+This plugin can show the canvas smoothed when zoomed in, on the screen alone. ⇒ 此擴充功能可以在放大時於螢幕上平滑顯示畫布。
+Randomise in the brush studio: each setting's new value ⇒ 筆刷工作室的「隨機」功能：各項設定的新值
+A filter ⇒ 一個濾鏡
+A plugin ⇒ 一個擴充功能
+Someone ⇒ 某人
+Changes a layer. ⇒ 更改圖層。
+Changes the app. ⇒ 更改 App。
+Eyedropper picks from layer ⇒ 滴管從圖層取色
+Interface size ⇒ 介面尺寸
+Paste into masks ⇒ 貼上到遮色片
+ColorDrop gap closing ⇒ 快速填色時封閉間隙
+Pick the picture for Your own paper on the Infinite Plugins card, under Paper. ⇒ 請到「擴充功能」頁面，在 Infinite Plugins 的「紙張」下，為「自訂紙張」選擇圖片。
+
+# 擴充功能筆刷
+Krita brushes ⇒ Krita 筆刷
+Krita brush studio ⇒ Krita 筆刷工作室
+ibisPaint brushes ⇒ ibisPaint 筆刷
+ibisPaint brush studio ⇒ ibisPaint 筆刷工作室
+ProCraft brushes ⇒ ProCraft 筆刷
+Brush files ⇒ 筆刷檔案
+Pen studio ⇒ 鋼筆工作室
+Wet Drag ⇒ 濕潤拖曳
+Plain Ink ⇒ 純墨水
+1 brush imported. ⇒ 已匯入 1 支筆刷。
+{d0} brushes imported. ⇒ 已匯入 {0} 支筆刷。
+1 brush imported, {d0} drawn by the built-in reader. ⇒ 已匯入 1 支筆刷，其中 {0} 支由內建讀取器繪製。
+{d0} brushes imported, {d1} drawn by the built-in reader. ⇒ 已匯入 {0} 支筆刷，其中 {1} 支由內建讀取器繪製。
+File too big for {0} ⇒ 檔案對 {0} 來說太大
+Pack too big for {0} ⇒ 套件對 {0} 來說太大
+{0} took too long ⇒ {0} 處理時間過長
+{0} couldn't read this file ⇒ {0} 無法讀取此檔案
+{0} couldn't read this pack ⇒ {0} 無法讀取此套件
+This file is too big for {0} on this device. ⇒ 這個檔案對這台裝置上的 {0} 來說太大。
+This pack is too big for {0} on this device. ⇒ 這個套件對這台裝置上的 {0} 來說太大。
+{0} took too long with this file. ⇒ {0} 處理此檔案的時間過長。
+{0} took too long with this pack. ⇒ {0} 處理此套件的時間過長。
+{0} couldn't read this file. ⇒ {0} 無法讀取此檔案。
+{0} couldn't read this pack. ⇒ {0} 無法讀取此套件。
+{0} Its brushes came in with the built-in reader instead, so they may look a little different. {1} is still on. ⇒ {~0}已改用內建讀取器匯入筆刷，筆觸外觀可能略有不同。{1} 仍保持開啟。
+This brush uses what the built-in reader draws only roughly: {0}. Turn on ibisPaint brushes in Prefs › Plugins to draw it as made. ⇒ 內建讀取器只能近似呈現此筆刷使用的下列功能：{0}。若要呈現原本的筆觸，請在「偏好設定 › 擴充功能」中開啟「ibisPaint 筆刷」。
+These brushes use what the built-in reader draws only roughly: {0}. Turn on ibisPaint brushes in Prefs › Plugins to draw them as made. ⇒ 內建讀取器只能近似呈現這些筆刷使用的下列功能：{0}。若要呈現原本的筆觸，請在「偏好設定 › 擴充功能」中開啟「ibisPaint 筆刷」。
+1 of these {d0} brushes uses what the built-in reader draws only roughly: {1}. Turn on ibisPaint brushes in Prefs › Plugins to draw them as made. ⇒ 這 {0} 支筆刷中有 1 支使用了內建讀取器只能近似呈現的功能：{1}。若要呈現原本的筆觸，請在「偏好設定 › 擴充功能」中開啟「ibisPaint 筆刷」。
+{d0} of these {d1} brushes use what the built-in reader draws only roughly: {2}. Turn on ibisPaint brushes in Prefs › Plugins to draw them as made. ⇒ 這 {1} 支筆刷中有 {0} 支使用了內建讀取器只能近似呈現的功能：{2}。若要呈現原本的筆觸，請在「偏好設定 › 擴充功能」中開啟「ibisPaint 筆刷」。
+
+# 擴充功能圖層與指令
+Erase stroke ⇒ 擦除筆觸
+Smudge stroke ⇒ 塗抹筆觸
+Paint stroke ⇒ 繪畫筆觸
+Redraw layer ⇒ 重新繪製圖層
+Delete strokes ⇒ 刪除筆觸
+Move strokes ⇒ 移動筆觸
+Restyle strokes ⇒ 更改筆觸樣式
+Smooth strokes ⇒ 平滑筆觸
+Vector layer ⇒ 向量圖層
+Filter layers ⇒ 濾鏡圖層
+Filters ⇒ 濾鏡
+Fills ⇒ 填充
+Solid Fill ⇒ 純色填充
+Screentone Fill ⇒ 網點填充
+Debris Fill ⇒ 碎屑填充
+Grunge Fill ⇒ 斑駁填充
+Scratch Fill ⇒ 刮痕填充
+Checker Fill ⇒ 棋盤填充
+Add a grid layer ⇒ 加入網格圖層
+Grid ⇒ 網格
+Big grid ⇒ 大網格
+No grid ⇒ 無網格
+Tint ⇒ 色調
+Fade ⇒ 淡化
+Warm ⇒ 暖色
+Smear ⇒ 抹開
+Fine ⇒ 細
+Finer ⇒ 更細
+Lighter ⇒ 更亮
+Softer ⇒ 更柔和
+Deeper ⇒ 更深
+Shown ⇒ 顯示
+Texture ⇒ 紋理
+Paper ⇒ 紙張
+Sound ⇒ 音效
+Level ⇒ 程度
+Offset ⇒ 偏移
+
+# 內建擴充功能：名稱、設定與說明
+Brush extras ⇒ 筆刷額外功能
+Randomise in the brush studio, a sound as you draw, a pressure for your finger, strokes moved off the pen tip and QuickShape curves, each with a switch of its own. ⇒ 可分別開啟或關閉筆刷工作室的隨機功能、繪畫音效、手指壓力、筆觸偏移和速創形狀曲線。
+Brush randomiser ⇒ 筆刷隨機產生器
+A Randomise button in the brush studio sets the brush's settings at random. Cancel takes it back. ⇒ 點一下筆刷工作室的「隨機」按鈕即可隨機調整筆刷設定。點一下「取消」即可復原。
+Brush sounds ⇒ 筆刷音效
+A sound as you draw: an eraser, pencil, pen, paintbrush, airbrush or spray can, by the brush. Import a recording for any of them. A brush can have its own in the Brush Studio. ⇒ 繪畫時會依筆刷類型播放橡皮擦、鉛筆、鋼筆、畫筆、噴槍或噴漆罐的音效。你可以為各類音效匯入錄音，也可以在筆刷工作室為個別筆刷設定專屬音效。
+Volume ⇒ 音量
+By brush ⇒ 依筆刷
+Eraser ⇒ 橡皮擦
+Paintbrush ⇒ 畫筆
+Airbrush ⇒ 噴槍
+Spray can ⇒ 噴漆罐
+Sound when erasing ⇒ 擦除時的音效
+Erasing sound ⇒ 擦除音效
+Eraser recording ⇒ 橡皮擦錄音
+Pencil recording ⇒ 鉛筆錄音
+Pen recording ⇒ 鋼筆錄音
+Paintbrush recording ⇒ 畫筆錄音
+Airbrush recording ⇒ 噴槍錄音
+Spray can recording ⇒ 噴漆罐錄音
+Own sound ⇒ 自訂音效
+No sound ⇒ 無音效
+Finger pressure ⇒ 手指壓力
+Gives your finger a pressure, as a pen has: the faster it moves the lighter it presses, and each stroke tapers in and out. Pens and mice draw as they do. ⇒ 用手指繪畫時會模擬觸控筆的壓力感應。手指移動越快，模擬的壓力越輕，每一筆的起筆和收筆處都會漸細。觸控筆和滑鼠的操作方式不變。
+Speed influence ⇒ 速度影響
+Start taper ⇒ 起筆錐化
+End taper ⇒ 收筆錐化
+Least pressure ⇒ 最小壓力
+Most pressure ⇒ 最大壓力
+Touch position offset ⇒ 觸控位置偏移
+Moves where your strokes land, for a pen whose ink doesn't sit under its tip. ⇒ 若筆跡偏離觸控筆的筆尖，可在此調整落筆位置。
+QuickShape curves ⇒ 速創形狀曲線
+A stroke that bends more than once snaps to a curve you can reshape: drag its points, tap one to make it a corner. ⇒ 筆觸轉彎兩次以上時，會自動轉成可編輯的曲線。拖移控制點可調整曲線，點一下控制點可將其改為轉角。
+Colour tools ⇒ 顏色工具
+A colour triangle in Classic, colour labels on layers and ColorDrop tools, each with a switch of its own. ⇒ 可分別開啟或關閉「經典」分頁的三角形選色器、圖層顏色標籤和快速填色工具。
+Colour triangle ⇒ 三角形選色器
+The colour panel's Classic tab picks saturation and brightness in a triangle instead of a square, with the hue on a ring round it if you like, switched from a menu in its corner. ⇒ 在顏色面板的「經典」分頁中，改用三角形選色器調整飽和度和亮度。你也可以從角落的選單切換是否在三角形外圍顯示色相環。
+Triangle in Classic ⇒ 在「經典」中使用三角形
+Hue ring around the triangle ⇒ 三角形周圍的色相環
+Picker only in the floating window ⇒ 浮動視窗只顯示選色器
+Colour labels ⇒ 顏色標籤
+Colour label ⇒ 顏色標籤
+No label ⇒ 無標籤
+Gives a layer or a group a colour label, one of eight, from Colour label in its options; the label shows on its row in the Layers panel and is saved with the artwork. ⇒ 在圖層或群組選項中點選「顏色標籤」，即可從八種顏色中選擇一種。標籤會顯示在圖層面板的對應列，並隨作品一起儲存。
+ColorDrop tools ⇒ 快速填色工具
+ColorDrop fills up to the lines on every layer you see, and keeps out of gaps in your lines. ⇒ 「快速填色」會以所有可見圖層的線條為邊界，避免顏色從線條的缺口溢出。
+ColorDrop fills by all layers ⇒ 快速填色時參照所有圖層
+Gap ⇒ 間隙
+Hue ring ⇒ 色相環
+Edit layout ⇒ 編輯版面
+Panels that float, snap to the edges and to each other, fold to a tab and make room for the canvas, and bars you move anywhere, kept for each way the screen turns. ⇒ 浮動面板可彼此貼齊、貼齊螢幕邊緣，或摺疊成標籤，為畫布騰出空間。工具列可自由移動。系統會依螢幕方向分別儲存版面配置。
+Movable panels ⇒ 可移動的面板
+The Layers panel, the brush library and the colour panel float where you put them, snap to the edges and to each other, fold to a tab and can make room for the canvas. ⇒ 圖層面板、筆刷庫和顏色面板都能浮動。你可以自由移動面板，讓面板彼此貼齊、貼齊螢幕邊緣，或摺疊成標籤，為畫布騰出空間。
+Layers panel can float ⇒ 圖層面板可浮動
+Brush library can float ⇒ 筆刷庫可浮動
+Snap to edges and panels ⇒ 貼齊邊緣與其他面板
+Snap distance ⇒ 貼齊距離
+Panels fold to a tab ⇒ 面板摺疊成標籤
+Docked panels make room ⇒ 停駐面板時為畫布留出空間
+All panels float ⇒ 所有面板都可浮動
+Every other panel tears off and floats too: Actions, Adjustments, each adjustment's controls and the Selection, Transform and Liquify bars, each window with Fold, Hide, Pin to Top and Reset Position. ⇒ 「動作」、「調整」、各項調整的控制項，以及選取、變形和液化工具列，都能拖出來當作浮動面板。各視窗都提供「摺疊」、「隱藏」、「固定在最上層」和「重設位置」功能。
+Panels stay open ⇒ 保持面板開啟
+A touch on the canvas with a panel open paints at once and leaves the panel open; the panel's own button closes it. ⇒ 面板開啟時，觸碰畫布即可直接繪畫，面板會保持開啟。點一下面板本身的按鈕即可關閉。
+A belt at the bottom left where floating panels park: let one go on it to park it as a chip, tap a chip to put it back, or drag it off anywhere. ⇒ 將浮動面板拖到左下角的工具腰帶後放開，即可收成小標籤。點一下標籤可讓面板回到原位，也可以將標籤拖到其他位置。
+Edit Layout in the Canvas tab: drag the top bar's two halves and the side bar anywhere, a bar against a side standing upright; panels open from where their buttons went. Reset puts them back. ⇒ 在「畫布」分頁點選「編輯版面」，即可分別拖移頂端列的左右兩半和側邊欄。工具列靠近螢幕側邊時會改為直向排列，面板則會從按鈕所在位置開啟。點一下「重設」即可復原。
+Collapse to edge ⇒ 收合到邊緣
+A bar or window against a side gets a button that slides it into that side, leaving a slim tab: tap the tab or pull it out to bring it back. Collapse All in Edit Layout and each window's menu. ⇒ 工具列或視窗靠近螢幕邊緣時，會多出一個收合按鈕。點一下即可將它收至邊緣，只留下一條細長的標籤。點一下標籤或將它拉出即可還原。「編輯版面」和各視窗選單也都提供「全部收合」。
+ibisPaint brushes from pictures of their QR codes, drawn as that app draws them: timed ends, pressure and speed, jitter and particles, Double and Watercolor brushes, with a brush studio of their own. ⇒ 從 QR 碼圖片讀取 ibisPaint 筆刷，並以該 App 的方式繪製：定時收筆、壓力與速度、抖動與粒子、雙重與水彩筆刷，還有專屬的筆刷工作室。
+Brushes from .brush and .brushset files, drawn by ProCraft's own brush engine: their shapes, grains, spacing, jitter, tapers, pen dynamics, colour dynamics and dual brushes. ⇒ 來自 .brush 與 .brushset 檔案的筆刷，以 ProCraft 自己的筆刷引擎繪製：形狀、顆粒、間距、抖動、錐化、觸控筆動態、顏色動態與雙重筆刷。
+Krita brush presets and bundles drawn as Krita draws them: their tips, spacing, pen dynamics, textures and masking brushes, edited in a Krita brush studio of their own. ⇒ 以 Krita 的方式繪製 Krita 筆刷預設與套件：筆尖、間距、觸控筆動態、紋理與遮色片筆刷，並在專屬的 Krita 筆刷工作室中編輯。
+Infinite Plugins ⇒ Infinite Plugins
+Lasso fill, a paper for each artwork, the Solo and Trace layer views, filter layers and colour panel extras, each with a switch of its own. ⇒ 套索填充、個別作品的紙張設定、「單獨」和「描圖」圖層檢視、濾鏡圖層及顏色面板的額外功能，都可以分別開啟或關閉。
+Strokes that fill what they go round: the Fills brushes it brings, any brush by its Fill row in the brush studio, or every stroke while Lasso fill is on (Actions > Canvas, or Alt+F). ⇒ 自動填滿筆觸圍住的區域。你可以使用隨附的「填充」筆刷，或到筆刷工作室為任一筆刷設定「填充」。若要套用到每一筆，請在「動作 > 畫布」開啟「套索填充」，或按 Alt+F。
+Show the fill while drawing ⇒ 繪畫時顯示填充
+Eraser too ⇒ 橡皮擦也適用
+A paper for each artwork, from Paper in the Layers panel or Actions > Canvas: every brush takes its grain, shown under the art in any colour, from the textures or your own pictures. ⇒ 在圖層面板的「紙張」或「動作 > 畫布」中，可為每件作品分別設定紙張。紙張會顯示在作品下方，顏色可自由選擇。所有筆刷都會呈現紙紋，紋理可使用內建素材或自己的圖片。
+Cold press ⇒ 冷壓
+Hot press ⇒ 熱壓
+Rough ⇒ 粗紋
+Laid ⇒ 條紋紙
+Your own ⇒ 自訂
+Paper colour ⇒ 紙張顏色
+Grain size ⇒ 顆粒大小
+Texture under the art ⇒ 作品下方的紋理
+Tooth ⇒ 紙紋
+A colour of your own ⇒ 自訂顏色
+Your own paper ⇒ 自訂紙張
+Your own paper {d0} ⇒ 自訂紙張 {0}
+Trace view ⇒ 描圖檢視
+Layer view, in the Layers panel or Actions > Canvas: Solo shows the layer you're on alone, Trace dims the rest (Alt+S, Alt+T), on the screen alone. What you save and export stays as it is. ⇒ 在圖層面板或「動作 > 畫布」中切換圖層檢視。「單獨」（Alt+S）只顯示目前的圖層，「描圖」（Alt+T）會調暗其他圖層。兩者都只影響螢幕顯示，不影響儲存或匯出的內容。
+Layer view ⇒ 圖層檢視
+Layers shown ⇒ 顯示的圖層
+Solo ⇒ 單獨
+Trace ⇒ 描圖
+Trace dims the others ⇒ 描圖時調暗其他圖層
+Layers of a filter from the Layers panel's +: what is below one shows changed, its value kept with it and set again any time, through its mask, opacity and blend mode. ⇒ 點一下圖層面板的「+」即可新增濾鏡圖層，將濾鏡效果套用到下方的內容。濾鏡設定會隨圖層儲存，可隨時調整。你也可以用遮色片、不透明度和混合模式控制效果。
+Colour extras ⇒ 顏色額外功能
+The colour panel's sliders step one unit at a tap on either end, and its swatch shows the colour as the panel opened beside the colour now. ⇒ 點一下顏色面板滑桿的兩端即可增減一個單位，色票也會並排顯示面板開啟時的顏色與目前的顏色。
+Sliders step at their ends ⇒ 點滑桿兩端逐步調整
+Colour before and now ⇒ 先前與目前的顏色
+Fill ⇒ 填充
+Fill what it encloses ⇒ 填滿圍住的區域
+Fill shown ⇒ 顯示填充
+As it's drawn ⇒ 繪畫時
+As the pen lifts ⇒ 提筆時
+Vibrance ⇒ 自然飽和度
+Temperature ⇒ 色溫
+Black & White ⇒ 黑白
+Glow ⇒ 光暈
+Sepia ⇒ 懷舊褐色
+Bokeh ⇒ 散景
+Lens Flare ⇒ 鏡頭光暈
+Dilate ⇒ 膨脹
+Erode ⇒ 侵蝕
+Emboss ⇒ 浮雕
+Fisheye ⇒ 魚眼
+Manga ⇒ 漫畫網點
+Hexagons ⇒ 六角形
+Pixelate ⇒ 像素化
+Stained Glass ⇒ 彩繪玻璃
+Edges ⇒ 邊緣
+Stereo ⇒ 立體
+Kaleidoscope ⇒ 萬花筒
+Direction ⇒ 方向
+Spin ⇒ 旋轉
+Interface look ⇒ 介面外觀
+The interface's size, colour and notices, its sliders, the area round the canvas and coloured brush previews, each with a switch of its own. ⇒ 可分別開啟或關閉介面大小、顏色、提示、滑桿、畫布周圍背景和彩色筆刷預覽等設定。
+Interface ⇒ 介面
+The interface to suit you: its size, part by part if you like, and colour, and undo and redo or everything done without a notice. ⇒ 自訂介面大小和顏色，也可分區調整大小。你可以只隱藏還原與重做提示，或隱藏所有動作提示。
+Size parts separately ⇒ 分別設定各區尺寸
+Floating panels ⇒ 浮動面板
+Popovers and menus ⇒ 彈出式視窗與選單
+Side bar ⇒ 側邊欄
+Top bar ⇒ 頂端列
+UI stays below status bar ⇒ 介面保持在狀態列下方
+Interface colour ⇒ 介面顏色
+Hide undo notices ⇒ 隱藏還原提示
+Hide all action notices ⇒ 隱藏所有動作提示
+Slider look ⇒ 滑桿外觀
+Makes the side bar's size and opacity sliders see-through frosted glass, the canvas behind them blurred and showing through. ⇒ 側邊欄的尺寸和不透明度滑桿會呈現半透明的毛玻璃效果，隱約透出後方的畫布。
+Frosted ⇒ 毛玻璃
+Canvas surround ⇒ 畫布周圍
+Shows the area round the canvas in a colour you pick, black too, or a picture of your own, in place of the interface's grey. ⇒ 將畫布周圍的灰色背景換成自選顏色（包括黑色）或自己的圖片。
+A picture of your own ⇒ 自訂圖片
+Coloured brush previews ⇒ 彩色筆刷預覽
+Draws the brush library's sample strokes in the colour you paint with, or a colour you pick, rather than white. ⇒ 將筆刷庫中範例筆觸的顏色從白色改為目前使用的顏色或指定顏色。
+A colour of its own ⇒ 指定顏色
+The brush in use too ⇒ 也套用至目前使用的筆刷
+Lets you change which keys do what, and give keys to zooming, turning and panning the canvas: pick a shortcut and press the new keys. ⇒ 你可以重新指定按鍵功能，也可以為畫布縮放、旋轉和平移設定快速鍵。選取要更改的快速鍵後，按下新按鍵即可。
+Layer tools ⇒ 圖層工具
+Picked layers take one opacity together, paste goes into masks and the eyedropper picks from a layer; grid and paper fills; and effects, each with a switch of its own. ⇒ 可分別開啟或關閉多圖層不透明度調整、貼上到遮色片、滴管從圖層取色、網格填充、紙張填充和特效。
+Picked layers take one opacity together, Paste can go into a mask, and the eyedropper can pick from the current layer alone. ⇒ 可同時調整所選圖層的不透明度、將內容貼到遮色片，或讓滴管只從目前的圖層取色。
+Opacity of picked layers ⇒ 已選取圖層的不透明度
+Layer fills ⇒ 圖層填充
+Fills a layer for you: a grid in the brush's colour, or paper behind the layer's paint. ⇒ 自動填充圖層：以筆刷顏色畫出網格，或在圖層內容後方加上紙張。
+Grid layer ⇒ 網格圖層
+Line width ⇒ 線寬
+Paper texture ⇒ 紙張紋理
+Warmth ⇒ 暖度
+Filters for Adjustments: the lines of a scanned drawing kept off the paper, an outline, and colours held to a few flat steps. ⇒ 「調整」中的濾鏡可從掃描圖稿中分離線條與紙張背景、加上外框，或將顏色簡化為少數幾個色階。
+Extract lines ⇒ 擷取線條
+Softness ⇒ 柔和度
+Keep the colour ⇒ 保留顏色
+Posterise ⇒ 色調分離
+Steps ⇒ 色階數
+Pop-up palette ⇒ 彈出式調色盤
+A ring of your recent colours and brushes that opens where the pen is: set a pen button to Pop-up palette in Prefs, Pen buttons, then tap a colour or a brush to take it. ⇒ 在「偏好設定 > 觸控筆按鈕」中，將其中一個按鈕設為「彈出式調色盤」。按下該按鈕，最近使用的顏色和筆刷就會環繞筆尖顯示，點一下即可選用。
+Recent colours ⇒ 最近使用的顏色
+Recent brushes ⇒ 最近使用的筆刷
+Close once one is picked ⇒ 選取後關閉
+Radial symmetry segments ⇒ 放射狀對稱分區
+Radial symmetry makes as many parts as you choose, not only eight. ⇒ 你可以自訂放射狀對稱的分區數，不限於八等分。
+Segments ⇒ 分區
+Storage folder ⇒ 儲存資料夾
+Keeps your artworks and time-lapse videos in a folder you pick, such as one a sync app keeps the same on your other devices, and brings in what changed there. ⇒ 將作品和縮時影片儲存到指定資料夾，並匯入該資料夾中的變更。你可以選擇由其他 App 同步至多部裝置的資料夾。
+Keep artworks in a folder ⇒ 將作品儲存到資料夾
+After each save, the artwork is written to the folder as one file, as Share makes it, named after it and kept up to date. A file there the app didn't write is never written over. ⇒ 每次儲存時，App 都會在指定資料夾中更新以作品命名的檔案，格式與「分享」時相同。App 絕不會覆寫由其他來源建立的檔案。
+Save time-lapse videos there ⇒ 將縮時影片儲存到同一資料夾
+A time-lapse video you export also goes into the folder. ⇒ 你匯出的縮時影片也會放進該資料夾。
+Bring in changes from the folder ⇒ 從資料夾匯入變更
+Careful: as the gallery opens, a newer file there replaces the gallery's copy, and new files come in. Changed in both places, both are kept. Nothing in the folder is deleted. ⇒ 請注意，開啟圖庫時，資料夾中較新的檔案會取代圖庫中的複本，新檔案也會一併匯入。如果兩邊的檔案都經過修改，則會保留兩個版本。資料夾中的檔案一律不會被刪除。
+Tweening ⇒ 補間動畫
+Animation Assist's frame options get In-between: a frame drawn between a frame and the next, the drawings slid and faded between them. Tap again for more. ⇒ 「動畫輔助」的影格選項會新增「補間」。點一下即可在目前影格與下一個影格之間插入一個影格，讓畫面以平移和淡入淡出的方式過渡。再次點選即可加入更多補間影格。
+Slide the drawings ⇒ 滑動圖畫
+Nearer the next frame ⇒ 靠近下一個影格
+Vector layers ⇒ 向量圖層
+Layers whose strokes stay strokes: drawn with any brush, then moved, restyled, cut or hidden as strokes, and filled by dropping a colour in them. ⇒ 向量圖層會保留每一筆的筆觸。你可以用任何筆刷繪畫，之後再逐筆移動、更改樣式、剪下或隱藏，也可以拖入顏色填滿封閉區域。
+Whole ⇒ 整筆
+Soft mask ⇒ 柔和遮色片
+Selections take touching strokes ⇒ 選取範圍碰到筆觸時選取整筆
+Selections take masks ⇒ 選取時包含遮色片
+Fills close gaps ⇒ 填充時封閉間隙
+Smudge nudges strokes ⇒ 塗抹會推動筆觸
+View tools ⇒ 檢視工具
+Values only, more Reference windows, Reset rotation and smoothing when zoomed in, each with a switch of its own. What you save and export stays as it is. ⇒ 只看明暗、更多參照視窗、重設旋轉，以及放大時平滑顯示，每項都有各自的開關。儲存與匯出的內容不受影響。
+Value check ⇒ 明暗檢查
+Values only, in Actions > Canvas or on Alt+G, shows the canvas in greys to check its values, on the screen alone: what you save, export and pick stays in colour. ⇒ 在「動作 > 畫布」中開啟「只看明暗」，或按 Alt+G，就能以灰階檢查畫面明暗。只有螢幕顯示會改變，儲存、匯出和取色時仍會保留原色。
+Values only ⇒ 只看明暗
+Reference windows ⇒ 參照視窗
+More than one Reference window open at once: + on a window opens another, each showing the canvas or a picture of its own, kept with the artwork. ⇒ 可同時開啟多個參照視窗。點一下視窗上的「+」即可新增視窗。每個視窗都能顯示畫布或各自指定的圖片，並隨作品一起儲存。
+Windows at once ⇒ 同時開啟的視窗數
+Rotation reset ⇒ 重設旋轉
+Reset rotation, in Actions > Canvas or on Alt+R, turns the canvas upright or to the nearest right angle. Switches keep pinching from turning it, and a quick pinch from fitting it to the screen. ⇒ 在「動作 > 畫布」中點選「重設旋轉」，或按 Alt+R，即可將畫布轉正或旋轉至最接近的 90° 倍數。你也可以停用雙指縮放時的旋轉功能，或停用快速捏合時自動縮放至螢幕大小的功能。
+Reset to ⇒ 重設為
+Upright ⇒ 正向
+Nearest 90° ⇒ 最接近的 90° 倍數
+Lock rotation while pinching ⇒ 捏合時鎖定旋轉
+No fit on a quick pinch ⇒ 快速捏合時不自動縮放至螢幕大小
+Smooth when zoomed ⇒ 放大時平滑顯示
+Shows the canvas smoothed when zoomed in, rather than each pixel as a square, on the screen alone: what you save, export and pick stays as it is. ⇒ 放大畫布時，像素之間會平滑過渡，減少方塊感。此設定只影響螢幕顯示，不影響儲存、匯出或取色。
+Reset rotation ⇒ 重設旋轉
+
+# 擴充功能相關的偏好設定（核心 app_values）
+How many parts radial symmetry makes. ⇒ 放射狀對稱的分區數量。
+How many Reference windows may be open at once. ⇒ 可同時開啟的參照視窗數量。
+A two-finger gesture leaves the canvas's turn as it is. ⇒ 雙指手勢不會改變畫布的旋轉角度。
+A quick pinch leaves the canvas's size as it is, rather than fitting it. ⇒ 快速捏合時維持畫布目前的縮放比例，不會自動縮放至螢幕大小。
+The canvas shows smoothed between its pixels however far it is zoomed in, on the screen alone. ⇒ 不論放大多少，畫布像素之間都會平滑顯示，只影響螢幕顯示。
+A touch on the canvas with a panel open paints at once and leaves the panel up. ⇒ 面板開啟時，觸碰畫布即可直接繪畫，面板會保持開啟。
+A picked layer's opacity changed sets every picked layer's. ⇒ 調整任一所選圖層的不透明度時，其他所選圖層也會同步調整。
+The eyedropper reads the current layer alone, not the canvas as it shows. ⇒ 滴管只從目前的圖層取色，忽略其他圖層的顏色。
+ColorDrop measures what it fills on every layer seen. ⇒ 「快速填色」會依所有可見圖層判斷填色範圍。
+Undo and redo go by without the notice naming what they did. ⇒ 還原或重做時，不顯示動作名稱。

@@ -29,7 +29,7 @@ import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -317,7 +317,7 @@ private fun ActionButton(
     Box(Modifier.buttonSize(width, upright).then(touch), contentAlignment = Alignment.Center) {
         Box(Modifier.size(Pc.ActionDiscSize * k).clip(CircleShape).background(lerp(Pc.ActionDisc, Pc.BarGlyphSelected, lit)))
         // the glyphs are drawn in a 44 frame, shown [glyph] across (most 36)
-        Icon(icon, contentDescription = label, tint = lerp(Pc.ActionGlyph, Color.White, lit), modifier = Modifier.requiredSize(glyph * k))
+        Icon(icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(label), tint = lerp(Pc.ActionGlyph, Color.White, lit), modifier = Modifier.requiredSize(glyph * k))
     }
 }
 
@@ -334,7 +334,7 @@ private fun ToolButton(icon: ImageVector, label: String, width: Dp, selected: Bo
     val touch = if (onHold != null) Modifier.tapOrHold(onClick, onHold) else Modifier.tap(onClick = onClick)
     Box(Modifier.buttonSize(width, upright).then(touch), contentAlignment = Alignment.Center) {
         // a 44 frame shown as it is, over the 38 tall button
-        Icon(icon, contentDescription = label, tint = lerp(Pc.BarGlyph, Pc.BarGlyphSelected, animateHighlight(selected)), modifier = Modifier.requiredSize(44.dp * Pc.barGlyphScale(width)))
+        Icon(icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(label), tint = lerp(Pc.BarGlyph, Pc.BarGlyphSelected, animateHighlight(selected)), modifier = Modifier.requiredSize(44.dp * Pc.barGlyphScale(width)))
     }
 }
 
@@ -535,8 +535,8 @@ private fun SideButton(icon: ImageVector, label: String, enabled: Boolean, modif
     val lit = androidx.compose.animation.core.animateFloatAsState(if (enabled) 1f else 0f, Motion.highlightOff(), label = "enabled").value
     Box(modifier.size(40.dp, 41.dp).then(if (repeats) Modifier.repeating(enabled, onClick) else Modifier.tap(enabled, onClick)), contentAlignment = Alignment.Center) {
         // a 50 frame shown 36 across
-        if (lit < 1f) Icon(icon, contentDescription = label.takeIf { lit <= 0f }, tint = Pc.SideGlyphDisabled, modifier = Modifier.requiredSize(36.dp))
-        if (lit > 0f) Icon(icon, contentDescription = label, tint = Pc.SideGlyph.copy(alpha = Pc.SideGlyph.alpha * lit), modifier = Modifier.requiredSize(36.dp))
+        if (lit < 1f) Icon(icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(label.takeIf { lit <= 0f }), tint = Pc.SideGlyphDisabled, modifier = Modifier.requiredSize(36.dp))
+        if (lit > 0f) Icon(icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(label), tint = Pc.SideGlyph.copy(alpha = Pc.SideGlyph.alpha * lit), modifier = Modifier.requiredSize(36.dp))
     }
 }
 
@@ -606,7 +606,7 @@ private fun SliderPanel(vm: CanvasViewModel, which: CanvasViewModel.SliderPanel,
         Text(
             androidx.compose.ui.text.buildAnnotatedString {
                 pushStyle(androidx.compose.ui.text.SpanStyle(fontWeight = FontWeight.Bold))
-                append(if (size) "Size" else "Opacity")
+                append(io.github.artcraftandroid.procraft.zh.zh(if (size) "Size" else "Opacity"))
                 pop()
                 append(" ${sideSliderShownPercent(size, value)}%")
             },
@@ -623,7 +623,7 @@ private fun SliderPanel(vm: CanvasViewModel, which: CanvasViewModel.SliderPanel,
             Box(Modifier.offset(150.dp, 6.dp).size(32.dp).tap { vm.toggleNotch(size) }, contentAlignment = Alignment.Center) {
                 Icon(
                     if (onNotch) PcIcons.NotchRemove else PcIcons.NotchAdd,
-                    contentDescription = if (onNotch) "Remove" else "Save",
+                    contentDescription = io.github.artcraftandroid.procraft.zh.zh(if (onNotch) "Remove" else "Save"),
                     tint = SliderPanelInk,
                     modifier = Modifier.size(24.dp),
                 )

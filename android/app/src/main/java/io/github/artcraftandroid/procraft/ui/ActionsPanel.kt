@@ -31,7 +31,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -599,7 +599,7 @@ private fun CursorPage(vm: CanvasViewModel, onBack: () -> Unit) {
     BackHandler(onBack = onBack)
     Row(Modifier.padding(start = 8.dp, top = 12.dp).height(44.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.size(44.dp, 34.dp).clickable(onClick = onBack), contentAlignment = Alignment.Center) {
-            Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
+            Icon(PcIcons.ChevronLeft, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Back"), tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
         }
         Text("Advanced cursor", color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1)
     }
@@ -636,7 +636,7 @@ private fun PenButtonsPage(vm: CanvasViewModel, onBack: () -> Unit) {
     }
     Row(Modifier.padding(start = 8.dp, top = 12.dp).height(44.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.size(44.dp, 34.dp).clickable { if (second != null) picking = null else onBack() }, contentAlignment = Alignment.Center) {
-            Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
+            Icon(PcIcons.ChevronLeft, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Back"), tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
         }
         Text(title, color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1)
     }
@@ -682,7 +682,7 @@ private fun PluginsPage(vm: CanvasViewModel, onRemove: (PluginInfo) -> Unit, onB
     }
     Row(Modifier.fillMaxWidth().padding(start = 8.dp, top = 12.dp).height(44.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.size(44.dp, 34.dp).clickable(onClick = onBack), contentAlignment = Alignment.Center) {
-            Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
+            Icon(PcIcons.ChevronLeft, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Back"), tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
         }
         Text("Plugins", color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1, modifier = Modifier.weight(1f))
         Box(Modifier.height(34.dp).clickable { importer.launch(arrayOf("*/*")) }.padding(horizontal = 16.dp), contentAlignment = Alignment.Center) {
@@ -1273,7 +1273,7 @@ private fun PressurePage(vm: CanvasViewModel, onBack: () -> Unit) {
     BackHandler(onBack = onBack)
     Row(Modifier.padding(start = 8.dp, top = 12.dp).height(44.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.size(44.dp, 34.dp).clickable(onClick = onBack), contentAlignment = Alignment.Center) {
-            Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
+            Icon(PcIcons.ChevronLeft, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Back"), tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
         }
         Text("Pressure & Smoothing", color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1)
     }

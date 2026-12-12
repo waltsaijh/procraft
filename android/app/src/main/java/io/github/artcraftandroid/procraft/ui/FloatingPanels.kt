@@ -172,7 +172,7 @@ private fun BoxScope.WindowTabs(tabs: List<WindowTab>, buttons: Int) {
                     .padding(horizontal = 10.dp),
                 contentAlignment = Alignment.Center,
             ) {
-                androidx.compose.material3.Text(
+                io.github.artcraftandroid.procraft.zh.Text(
                     tab.title,
                     color = Pc.PanelTitle,
                     fontSize = androidx.compose.ui.unit.TextUnit(13f, androidx.compose.ui.unit.TextUnitType.Sp),
@@ -283,7 +283,7 @@ internal fun FloatingMenuButton(modifier: Modifier, menu: WindowMenu) {
     var open by remember { mutableStateOf(false) }
     Box(modifier) {
         Box(
-            Modifier.size(40.dp).semantics { contentDescription = "Window" }.clickable { open = true }.drawBehind {
+            Modifier.size(40.dp).semantics { contentDescription = io.github.artcraftandroid.procraft.zh.zh("Window") }.clickable { open = true }.drawBehind {
                 drawCircle(androidx.compose.ui.graphics.Color.White.copy(alpha = 0.15f), 8.5.dp.toPx())
                 for (dx in listOf(-3.6f, 0f, 3.6f)) {
                     drawCircle(androidx.compose.ui.graphics.Color.Black.copy(alpha = 0.35f), 1.1.dp.toPx(), center + Offset(dx.dp.toPx(), 0f))
@@ -343,7 +343,7 @@ internal fun PieceGrabber(vm: CanvasViewModel, piece: LayoutPiece, modifier: Mod
 @Composable
 internal fun FloatingFold(modifier: Modifier, onFold: () -> Unit) {
     Box(
-        modifier.size(40.dp).semantics { contentDescription = "Fold" }.clickable(onClick = onFold).drawBehind {
+        modifier.size(40.dp).semantics { contentDescription = io.github.artcraftandroid.procraft.zh.zh("Fold") }.clickable(onClick = onFold).drawBehind {
             drawCircle(androidx.compose.ui.graphics.Color.White.copy(alpha = 0.15f), 8.5.dp.toPx())
             val d = 3.6.dp.toPx()
             drawLine(androidx.compose.ui.graphics.Color.Black.copy(alpha = 0.3f), center + Offset(-d, 0f), center + Offset(d, 0f), 1.3.dp.toPx())
@@ -377,7 +377,7 @@ internal fun FloatingTab(vm: CanvasViewModel, piece: LayoutPiece, shown: PieceSh
             shown.width.dp,
             0.dp,
             at.height(shown.height.dp)
-                .semantics { contentDescription = "$title, folded" }
+                .semantics { contentDescription = io.github.artcraftandroid.procraft.zh.zh("$title, folded") }
                 .pointerInput(Unit) { detectTapGestures { vm.foldPiece(piece, false) } }
                 .pointerInput(Unit) { dragsFrame({ now }, sizing = false, { tabNow }, { dp }) },
             side = ArrowSide.NONE,
@@ -386,7 +386,7 @@ internal fun FloatingTab(vm: CanvasViewModel, piece: LayoutPiece, shown: PieceSh
                 Modifier.fillMaxSize().padding(horizontal = 14.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                androidx.compose.material3.Text(
+                io.github.artcraftandroid.procraft.zh.Text(
                     title,
                     color = Pc.PanelTitle,
                     fontSize = androidx.compose.ui.unit.TextUnit(15f, androidx.compose.ui.unit.TextUnitType.Sp),
@@ -781,7 +781,7 @@ fun BoxScope.EditLayoutHandles(vm: CanvasViewModel) {
             Box(
                 Modifier.offset { IntOffset((r.x * d).roundToInt(), (r.y * d).roundToInt()) }.size(r.width.dp, r.height.dp)
                     .border(2.dp, Pc.Accent, androidx.compose.foundation.shape.RoundedCornerShape(12.dp))
-                    .semantics { contentDescription = "Move" }
+                    .semantics { contentDescription = io.github.artcraftandroid.procraft.zh.zh("Move") }
                     .pointerInput(bar) {
                         var total = Offset.Zero
                         detectDragGestures(
@@ -821,7 +821,7 @@ fun BoxScope.EditLayoutHandles(vm: CanvasViewModel) {
         rows += "Reset" to { vm.resetLayout() }
         rows += "Done" to { vm.doneEditLayout() }
         for ((label, act) in rows) {
-            androidx.compose.material3.Text(
+            io.github.artcraftandroid.procraft.zh.Text(
                 label,
                 color = Pc.Accent,
                 fontSize = androidx.compose.ui.unit.TextUnit(17f, androidx.compose.ui.unit.TextUnitType.Sp),
@@ -849,20 +849,20 @@ private fun NamedLayoutsList(vm: CanvasViewModel, onAsk: (Pair<String?, String>)
                     Modifier.fillMaxWidth().height(44.dp).clickable { vm.chooseLayout(name) }.padding(start = 16.dp, end = 6.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    androidx.compose.material3.Text(
+                    io.github.artcraftandroid.procraft.zh.Text(
                         (if (name == chosen) "\u2713 " else "") + name,
                         color = Pc.MenuInk,
                         fontSize = androidx.compose.ui.unit.TextUnit(17f, androidx.compose.ui.unit.TextUnitType.Sp),
                         maxLines = 1,
                         modifier = Modifier.weight(1f),
                     )
-                    androidx.compose.material3.Text(
+                    io.github.artcraftandroid.procraft.zh.Text(
                         "Rename",
                         color = Pc.Accent,
                         fontSize = androidx.compose.ui.unit.TextUnit(15f, androidx.compose.ui.unit.TextUnitType.Sp),
                         modifier = Modifier.clickable { onAsk(name to name) }.padding(horizontal = 8.dp, vertical = 10.dp),
                     )
-                    androidx.compose.material3.Text(
+                    io.github.artcraftandroid.procraft.zh.Text(
                         "Delete",
                         color = Pc.Accent,
                         fontSize = androidx.compose.ui.unit.TextUnit(15f, androidx.compose.ui.unit.TextUnitType.Sp),
@@ -870,7 +870,7 @@ private fun NamedLayoutsList(vm: CanvasViewModel, onAsk: (Pair<String?, String>)
                     )
                 }
             }
-            androidx.compose.material3.Text(
+            io.github.artcraftandroid.procraft.zh.Text(
                 "Save Layout",
                 color = Pc.Accent,
                 fontSize = androidx.compose.ui.unit.TextUnit(17f, androidx.compose.ui.unit.TextUnitType.Sp),
@@ -910,7 +910,7 @@ private fun ToolBelt(vm: CanvasViewModel, belt: io.github.artcraftandroid.procra
         }
         chips {
             if (belt.pieces.isEmpty()) {
-                androidx.compose.material3.Text(
+                io.github.artcraftandroid.procraft.zh.Text(
                     "Tool Belt",
                     color = Pc.PanelTitle.copy(alpha = 0.5f),
                     fontSize = androidx.compose.ui.unit.TextUnit(13f, androidx.compose.ui.unit.TextUnitType.Sp),
@@ -950,7 +950,7 @@ private fun ToolBelt(vm: CanvasViewModel, belt: io.github.artcraftandroid.procra
                         },
                     contentAlignment = Alignment.Center,
                 ) {
-                    androidx.compose.material3.Text(
+                    io.github.artcraftandroid.procraft.zh.Text(
                         pieceTitle(piece),
                         color = Pc.PanelTitle,
                         fontSize = androidx.compose.ui.unit.TextUnit(13f, androidx.compose.ui.unit.TextUnitType.Sp),

@@ -1,0 +1,395 @@
+# ProCraft 的台灣繁體中文：英文 ⇒ 中文，一行一則。
+# 用語先參考 Procreate 繁體中文版；與台灣常見說法衝突時用台灣說法（複製／建立複本、鎖定透明像素、剪裁遮色片、匯入／匯出、變形、漸層對應），
+# ColorDrop 為「快速填色」，StreamLine 為「線條平滑」，plugin 為「擴充功能」（plugin's xxx 為「擴充xxx」）。
+# 第 1 部分：主畫面、工具、動作選單、設定頁
+
+# 工具列與主畫面
+Gallery ⇒ 圖庫
+Actions ⇒ 動作
+Adjustments ⇒ 調整
+Selection ⇒ 選取
+Transform ⇒ 變形
+Paint ⇒ 繪畫
+Smudge ⇒ 塗抹
+Erase ⇒ 擦除
+Layers ⇒ 圖層
+Colors ⇒ 顏色
+Colours ⇒ 顏色
+Color ⇒ 顏色
+Colour ⇒ 顏色
+Undo ⇒ 還原
+Redo ⇒ 重做
+Save ⇒ 儲存
+Save as ⇒ 另存新檔
+Size ⇒ 尺寸
+Opacity ⇒ 不透明度
+Modify ⇒ 修改
+Show the interface ⇒ 顯示介面
+Done ⇒ 完成
+Cancel ⇒ 取消
+OK ⇒ 好
+Back ⇒ 返回
+Close ⇒ 關閉
+Next ⇒ 下一步
+Edit ⇒ 編輯
+Delete ⇒ 刪除
+Remove ⇒ 移除
+Duplicate ⇒ 建立複本
+Rename ⇒ 重新命名
+Reset ⇒ 重設
+Reset all ⇒ 全部重設
+Clear ⇒ 清除
+Choose ⇒ 選擇
+Apply ⇒ 套用
+Preview ⇒ 預覽
+Import ⇒ 匯入
+Export ⇒ 匯出
+Share ⇒ 分享
+More ⇒ 更多
+Settings ⇒ 設定
+Options ⇒ 選項
+Search ⇒ 搜尋
+Find ⇒ 尋找
+No results ⇒ 找不到結果
+Open ⇒ 開啟
+Open Anyway ⇒ 仍要開啟
+Opening… ⇒ 正在開啟…
+Create ⇒ 建立
+Change ⇒ 更改
+Don't change ⇒ 不要更改
+Stay ⇒ 留在這裡
+Later ⇒ 稍後
+Turn on ⇒ 開啟
+Turn off ⇒ 關閉
+Turn Off ⇒ 關閉
+On ⇒ 開啟
+Off ⇒ 關閉
+None ⇒ 無
+All ⇒ 全部
+Default ⇒ 預設
+Normal ⇒ 正常
+Custom ⇒ 自訂
+Name ⇒ 名稱
+Show ⇒ 顯示
+Hide ⇒ 隱藏
+Unlock ⇒ 解鎖
+Lock ⇒ 鎖定
+Locked ⇒ 已鎖定
+Pin ⇒ 釘選
+Unpin ⇒ 取消釘選
+Pinned ⇒ 已釘選
+Recent ⇒ 最近使用
+Combine ⇒ 組合
+Merge ⇒ 合併
+Group ⇒ 群組
+Select All ⇒ 全選
+Collapse ⇒ 收合
+Collapsed ⇒ 已收合
+Expand ⇒ 擴張
+Move ⇒ 移動
+Fit Canvas ⇒ 縮放畫布至螢幕大小
+Leave Without Saving ⇒ 不儲存並離開
+Make ⇒ 製作
+Keep ⇒ 保留
+Go ⇒ 前往
+Now ⇒ 現在
+# 鍵盤快速鍵擴充功能：旋轉畫布快速鍵每按一次轉幾度（5°～90°）
+Step ⇒ 每次旋轉
+Releases ⇒ 發行版本
+Window ⇒ 視窗
+Image ⇒ 影像
+Photo ⇒ 照片
+Picture ⇒ 圖片
+Video ⇒ 影片
+File ⇒ 檔案
+Files ⇒ 檔案
+Folder ⇒ 資料夾
+Folders ⇒ 資料夾
+Recording ⇒ 錄音
+Exporting ⇒ 正在匯出
+Importing ⇒ 正在匯入
+Importing brushes ⇒ 正在匯入筆刷
+Editing ⇒ 編輯中
+Untitled ⇒ 未命名
+Untitled Artwork ⇒ 未命名作品
+Untitled Canvas ⇒ 未命名畫布
+Artwork ⇒ 作品
+Artworks ⇒ 作品
+Art ⇒ 作品
+Stack ⇒ 堆疊
+
+# 筆刷大小與不透明度側邊欄
+Size & Opacity sidebar ⇒ 尺寸與不透明度側邊欄
+
+# 動作選單
+Add ⇒ 加入
+Canvas ⇒ 畫布
+Prefs ⇒ 偏好設定
+Help ⇒ 說明
+3D ⇒ 3D
+Insert a file ⇒ 插入檔案
+Insert a private file ⇒ 插入私密檔案
+Insert a photo ⇒ 插入照片
+Insert a private photo ⇒ 插入私密照片
+Take a photo ⇒ 拍照
+Take a private photo ⇒ 拍攝私密照片
+Add text ⇒ 加入文字
+Add Text ⇒ 加入文字
+Cut ⇒ 剪下
+Copy ⇒ 複製
+Copy canvas ⇒ 複製畫布
+Paste ⇒ 貼上
+Paste Private ⇒ 私密貼上
+No camera app is available. ⇒ 沒有可用的相機 App。
+Crop & Resize ⇒ 裁切與調整大小
+Crop and Resize ⇒ 裁切與調整大小
+Animation Assist ⇒ 動畫輔助
+Page Assist ⇒ 頁面輔助
+Drawing Guide ⇒ 繪圖指引
+Edit Drawing Guide ⇒ 編輯繪圖指引
+Reference ⇒ 參照
+Flip horizontal ⇒ 水平翻轉畫布
+Flip vertical ⇒ 垂直翻轉畫布
+Canvas information ⇒ 畫布資訊
+Share Image ⇒ 分享影像
+Share Layers ⇒ 分享圖層
+PNG Files ⇒ PNG 檔案
+Animated GIF ⇒ 動態 GIF
+Animated PNG ⇒ 動態 PNG
+Animated MP4 ⇒ 動態 MP4
+Animated HEVC ⇒ 動態 HEVC
+PDF of the layers ⇒ 圖層 PDF
+SVG (vector layers) ⇒ SVG（向量圖層）
+Time-lapse ⇒ 縮時攝影
+Time-lapse Replay ⇒ 縮時重播
+Time-lapse Recording ⇒ 縮時錄製
+Export time-lapse video ⇒ 匯出縮時影片
+There is no time-lapse to export yet. ⇒ 目前還沒有可匯出的縮時影片。
+Video length ⇒ 影片長度
+30 Seconds ⇒ 30 秒
+Full length ⇒ 完整長度
+Purge Video? ⇒ 清除影片？
+The video recorded so far will be deleted.\nIt can't be brought back. ⇒ 目前錄製的影片將被刪除。\n刪除後無法復原。
+Purge ⇒ 清除
+Don't Purge ⇒ 不要清除
+Light interface ⇒ 淺色介面
+Right-hand interface ⇒ 右側介面
+Brush scaling ⇒ 筆刷縮放
+Dynamic brush scaling ⇒ 動態筆刷縮放
+Screen ⇒ 螢幕
+Relative to canvas ⇒ 相對於畫布
+Relative to screen ⇒ 相對於螢幕
+Project canvas ⇒ 投影畫布
+Brush cursor ⇒ 筆刷游標
+Advanced cursor settings ⇒ 進階游標設定
+Advanced cursor ⇒ 進階游標
+Brush cursor visibility ⇒ 筆刷游標可見度
+Show while hovering ⇒ 懸停時顯示
+Show while painting ⇒ 繪畫時顯示
+Show both ⇒ 兩者都顯示
+Brush outline style ⇒ 筆刷外框樣式
+High contrast ⇒ 高對比
+Active color ⇒ 目前顏色
+Per brush ⇒ 依筆刷
+Pen buttons ⇒ 觸控筆按鈕
+Pen button ⇒ 觸控筆按鈕
+Pen second button ⇒ 觸控筆的第二個按鈕
+Pressure and Smoothing ⇒ 壓力與平滑度
+Pressure & Smoothing ⇒ 壓力與平滑度
+Gesture controls ⇒ 手勢控制
+Plugins ⇒ 擴充功能
+Rapid undo delay ⇒ 快速還原延遲
+Selection mask visibility ⇒ 選取遮色片可見度
+About ProCraft ⇒ 關於 ProCraft
+Version {0} ⇒ 版本 {0}
+Version {0} Build {1} ⇒ 版本 {0}（組建 {1}）
+Licences ⇒ 授權條款
+Licenses ⇒ 授權條款
+Keyboard shortcuts ⇒ 鍵盤快速鍵
+Advanced settings ⇒ 進階設定
+Share log ⇒ 分享記錄檔
+Share Log ⇒ 分享記錄檔
+Save to Gallery ⇒ 儲存到相簿
+Save to device ⇒ 儲存到裝置
+The file was exported, but it couldn't be offered to other apps. ⇒ 檔案已匯出，但無法分享給其他 App。
+The log couldn't be made ready to share. ⇒ 無法準備要分享的記錄檔。
+Stabilization ⇒ 穩定化
+Motion Filtering ⇒ 動態過濾
+Motion Filtering Expression ⇒ 動態過濾表現
+Tip Attachment ⇒ 筆尖附著
+App Pressure Sensitivity ⇒ App 壓力靈敏度
+Edit Layout ⇒ 編輯版面
+
+# 3D
+Share Model ⇒ 分享模型
+Share Textures ⇒ 分享紋理
+Show 2D texture ⇒ 顯示 2D 紋理
+Paint through mesh ⇒ 穿透網格繪畫
+Edit lighting & environment ⇒ 編輯光源與環境
+View in AR ⇒ 以 AR 檢視
+
+# 擴充功能頁
+Nothing imported yet. Import a .procraft-plugin file to add one. ⇒ 尚未匯入任何擴充功能。請匯入 .procraft-plugin 檔案以新增擴充功能。
+Restricted mode ⇒ 限制模式
+Only the plugins that come with ProCraft run. Turn it off to use plugins from anywhere else. ⇒ 只會執行 ProCraft 內建的擴充功能。關閉後即可使用其他來源的擴充功能。
+Plugins from anywhere else can run. They can do anything ProCraft can do. ⇒ 允許執行其他來源的擴充功能。這些擴充功能可以執行 ProCraft 的所有操作。
+Turn off Restricted mode? ⇒ 關閉限制模式？
+Remove this plugin? ⇒ 移除此擴充功能？
+“{0}” goes, and its settings with it. ⇒ 「{0}」及其設定將一併移除。
+Now a plugin ⇒ 已改為擴充功能
+Start with plugins off? ⇒ 要在關閉擴充功能的狀態下啟動嗎？
+Turn Them Off ⇒ 關閉擴充功能
+Keep Them On ⇒ 保持開啟
+Use the 64-bit version ⇒ 請使用 64 位元版本
+This is ProCraft's 32-bit version, for older tablets. This tablet runs the 64-bit one, which newer Android expects: install the file ending in arm64.apk over this one, and your artworks stay. ⇒ 這是供舊款平板使用的 ProCraft 32 位元版本。你的平板支援新版 Android 所需的 64 位元版本。請直接安裝檔名以 arm64.apk 結尾的檔案來更新，原有作品都會保留。
+
+# 設定頁（系統設定中的 ProCraft）
+‹ Settings ⇒ ‹ 設定
+Canvas Orientation Memory ⇒ 記住畫布方向
+An artwork opens zoomed and turned as it was left. ⇒ 開啟作品時，沿用上次的縮放比例和旋轉角度。
+Fit Canvas Inside Interface ⇒ 縮放畫布時避開工具列
+A fitted canvas keeps clear of the top bar and the sidebar. ⇒ 將畫布縮放至適合螢幕大小時，畫布會避開頂端列和側邊欄。
+Disable Time-lapse ⇒ 停用縮時
+New artworks don't record their time-lapse. ⇒ 新作品不錄製縮時影片。
+Simplified Undos ⇒ 簡化還原
+Strokes made in an adjustment undo together once it is left. ⇒ 結束調整後，只要還原一次，就能撤銷調整期間畫下的所有筆觸。
+Keep Paint Moved Off Canvas ⇒ 保留移出畫布的內容
+Paint moved past the canvas's edge stays with its layer, to bring back later. Off, it is cut off. ⇒ 移出畫布的內容會保留在原圖層，之後可移回畫布。關閉此選項後，超出畫布的部分會被裁掉。
+Maximum Speed Distance ⇒ 判定為高速的移動距離
+How far the pen moves before a brush's speed dynamics count it as fast. ⇒ 設定觸控筆需移動多遠，筆刷才會將這一筆判定為高速筆觸。
+Drag and Drop export ⇒ 拖放匯出
+Preferred file format ⇒ 偏好的檔案格式
+Preferred image format ⇒ 偏好的影像格式
+Accessibility ⇒ 輔助使用
+Single Touch Gestures Companion ⇒ 單指手勢輔助工具
+A floating bar of undo, redo, zoom, move and fit for one finger. ⇒ 透過浮動工具列，單指即可還原、重做、縮放、移動畫布，或讓整張畫布顯示在螢幕上。
+Color Description Notifications ⇒ 顏色描述通知
+A message names the colour once it stops changing. ⇒ 顏色不再變動時，會顯示顏色名稱。
+Feedback Sounds ⇒ 回饋音效
+Undo, redo, tools and panels click as they are used. ⇒ 還原、重做或操作工具與面板時，會發出點按聲。
+Tap Assistance - Initial Touch Location Support ⇒ 點按輔助：以最初觸碰位置為準
+A tap lands where the finger first touched, even if it drifts before lifting. ⇒ 即使手指在抬起前稍微移動，仍以最初觸碰的位置為點按位置。
+Display ⇒ 顯示器
+Wide Color ⇒ 廣色域
+Display P3 canvases show their brightest colors. Turn off if the bars blur or colors look dull on this screen. ⇒ Display P3 畫布會顯示最鮮豔的顏色。如果在此螢幕上工具列模糊或顏色顯得暗沉，請關閉此選項。
+The interface font is Inter, by The Inter Project Authors, under the SIL Open Font License 1.1. ⇒ 介面字型為 The Inter Project Authors 製作的 Inter，採用 SIL Open Font License 1.1 授權。
+The app keeps Lucide icons (lucide.dev), by Lucide Icons and Contributors, under the ISC License. ⇒ 本 App 使用 Lucide Icons and Contributors 製作的 Lucide 圖示（lucide.dev），採用 ISC 授權。
+
+# 儲存與分享
+Couldn't save the file ⇒ 無法儲存檔案
+Couldn't save to Gallery without storage access ⇒ 沒有儲存空間存取權，無法儲存到相簿
+Saved to Gallery ⇒ 已儲存到相簿
+{d0} saved to Gallery ⇒ 已將 {0} 個項目儲存到相簿
+Couldn't save to Gallery ⇒ 無法儲存到相簿
+Saved {d0} of {d1} to Gallery ⇒ 已將 {0} 個項目儲存到相簿（共 {1} 個）
+Recent artwork ⇒ 最近的作品
+Opens ProCraft at the artwork you worked on last. ⇒ 啟動 ProCraft 並自動開啟上次編輯的作品。
+
+# 狀態提示
+Layer copied ⇒ 已複製圖層
+Canvas copied ⇒ 已複製畫布
+Layer cut ⇒ 已剪下圖層
+Layer cleared ⇒ 已清除圖層
+Text rasterized ⇒ 文字已點陣化
+Layer rasterized ⇒ 圖層已點陣化
+Adjustment applied ⇒ 已套用調整
+Selection reloaded ⇒ 已重新載入選取範圍
+Frames saved to timeline ⇒ 影格已存到時間軸
+Fonts imported ⇒ 已匯入字型
+Font imported ⇒ 已匯入字型
+Palette added. ⇒ 已加入調色盤。
+Brushes added to the library. ⇒ 筆刷已加入筆刷庫。
+Brushes will be added to the library when a canvas opens. ⇒ 開啟畫布時，筆刷就會加入筆刷庫。
+Finishing the fill… ⇒ 正在完成填色…
+Nothing is drawn there. ⇒ 這裡沒有畫任何內容。
+Copied to paste here: the system clipboard didn't take the picture. ⇒ 圖片已複製，可在此貼上，但無法複製到系統剪貼簿。
+The system clipboard didn't take the text. ⇒ 無法將文字複製到系統剪貼簿。
+Previous colour ⇒ 前一個顏色
+Snapped to {0} ⇒ 已修正為{~0}
+a line ⇒ 直線
+a polyline ⇒ 折線
+an arc ⇒ 弧線
+a curve ⇒ 曲線
+an ellipse ⇒ 橢圓
+a circle ⇒ 圓形
+a triangle ⇒ 三角形
+an equilateral triangle ⇒ 正三角形
+a quadrilateral ⇒ 四邊形
+a rectangle ⇒ 矩形
+a square ⇒ 正方形
+{0} with the current brush ⇒ 使用目前的筆刷{~0}
+Painting ⇒ 繪畫
+Smudging ⇒ 塗抹
+Erasing ⇒ 擦除
+Advanced mesh {0} ⇒ 進階網格{~0}
+Snapping {0} ⇒ 貼齊{~0}
+Magnetics {0} ⇒ 磁性{~0}
+Drawing Assist on ⇒ 輔助繪圖已開啟
+Drawing Assist off ⇒ 輔助繪圖已關閉
+Alpha Lock on ⇒ 鎖定透明像素已開啟
+Alpha Lock off ⇒ 鎖定透明像素已關閉
+Solo visibility on ⇒ 單獨顯示已開啟
+Solo visibility off ⇒ 單獨顯示已關閉
+The tablet took that three-finger touch: turn off its three-finger screenshot to use three fingers here. ⇒ 平板攔截了三指手勢。請先關閉平板的三指截圖功能，才能在這裡使用三指手勢。
+
+# 錯誤訊息
+This file can't be read. ⇒ 無法讀取此檔案。
+This file could not be read. ⇒ 無法讀取此檔案。
+This file can't be opened. ⇒ 無法開啟此檔案。
+This plugin couldn't be removed. ⇒ 無法移除此擴充功能。
+This sound couldn't be used. ⇒ 無法使用此音效。
+This picture couldn't be used. Pick a PNG or a JPEG. ⇒ 無法使用此圖片。請選擇 PNG 或 JPEG。
+This picture couldn't be used. ⇒ 無法使用此圖片。
+This folder couldn't be used. ⇒ 無法使用此資料夾。
+This file isn't a color profile. ⇒ 此檔案不是色彩描述檔。
+This canvas holds at most {d0} layers. ⇒ 此畫布最多可容納 {0} 個圖層。
+The plugin couldn't make this artwork. ⇒ 擴充功能無法建立此作品。
+This picture can't be opened. ⇒ 無法開啟此圖片。
+This picture can't be read. ⇒ 無法讀取此圖片。
+A model can have four lights at most. ⇒ 一個模型最多只能有四個光源。
+Those meshes aren't in the same texture set ⇒ 這些網格不在同一個紋理組中
+This model can't be opened: {0}. ⇒ 無法開啟此模型：{0}。
+This model can't be opened. ⇒ 無法開啟此模型。
+This palette can't be read. ⇒ 無法讀取此調色盤。
+This file has no brushes in it. ⇒ 此檔案中沒有筆刷。
+This PDF has more pages than a canvas its size can hold as layers ({d0}). ⇒ 此 PDF 的頁數超過同尺寸畫布可容納的圖層數（{0}）。
+This PDF can't be opened. ⇒ 無法開啟此 PDF。
+This file has more layers than a canvas its size can hold ({d0}). ⇒ 此檔案的圖層數超過同尺寸畫布可容納的數量（{0}）。
+This file's canvas is larger than this device can hold. ⇒ 此畫布尺寸超出這台裝置可處理的範圍。
+This kind of PSD can't be opened. ⇒ 無法開啟這類 PSD 檔案。
+The artwork couldn't be exported. ⇒ 無法匯出作品。
+This artwork can't be exported. ⇒ 無法匯出此作品。
+This device's graphics can't draw the canvas. ⇒ 這台裝置的圖形處理器無法繪製此畫布。
+This artwork can't be opened. ⇒ 無法開啟此作品。
+The photo couldn't be kept. ⇒ 無法儲存照片。
+The signature couldn't be kept. ⇒ 無法儲存簽名。
+This video can't be opened. ⇒ 無法開啟此影片。
+The time-lapse video couldn't be made. ⇒ 無法製作縮時影片。
+The time-lapse can't be read on this device. ⇒ 這台裝置無法讀取縮時影片。
+The time-lapse can't be read on this device ⇒ 這台裝置無法讀取縮時影片
+{d0} frames of the time-lapse can't be read on this device: the one before each shows in its place. ⇒ 這台裝置無法讀取縮時影片中的 {0} 個影格，將以各自的前一個影格代替。
+This library can't be opened. ⇒ 無法開啟此筆刷庫。
+The library couldn't be renamed. ⇒ 無法重新命名筆刷庫。
+A new library couldn't be made. ⇒ 無法建立新的筆刷庫。
+The library couldn't be copied. ⇒ 無法複製筆刷庫。
+The library couldn't be deleted. ⇒ 無法刪除筆刷庫。
+The library couldn't be put back. ⇒ 無法復原筆刷庫。
+This brush couldn't be shared. ⇒ 無法分享此筆刷。
+This brush set couldn't be shared. ⇒ 無法分享此筆刷組。
+This library couldn't be shared. ⇒ 無法分享此筆刷庫。
+This library couldn't be added. ⇒ 無法加入此筆刷庫。
+A brush file couldn't be read. ⇒ 無法讀取某個筆刷檔案。
+The brush library couldn't be kept. The storage may be full. ⇒ 無法儲存筆刷庫。儲存空間可能已滿。
+There's no picture to paste. ⇒ 沒有可貼上的圖片。
+The animation could not be exported. ⇒ 無法匯出動畫。
+The picture couldn't be exported. ⇒ 無法匯出圖片。
+The palettes couldn't be kept. ⇒ 無法儲存調色盤。
+An in-between goes between two frames of one layer each, with something drawn. ⇒ 兩個影格都必須只有一個圖層，且都有繪製內容，才能在兩者之間加入補間影格。
+The layers couldn't be exported. ⇒ 無法匯出圖層。
+Part of the time-lapse is missing from the artwork. ⇒ 作品中缺少部分縮時影片。
+The last export is still stopping. Try again in a moment. ⇒ 上次的匯出作業尚未完全停止，請稍後再試。
+The export stopped responding and was cancelled. Try again, or restart the app. ⇒ 匯出沒有回應，已取消。請再試一次，或重新啟動 App。
+There isn't enough room on this device to import this file. ⇒ 這台裝置的空間不足，無法匯入此檔案。
+Import cancelled. No brushes were added. ⇒ 已取消匯入，沒有加入任何筆刷。
+1 of {d0} artworks couldn't be exported and was left out. ⇒ {0} 件作品中有 1 件無法匯出，已略過。
+{d0} of {d1} artworks couldn't be exported and were left out. ⇒ {1} 件作品中有 {0} 件無法匯出，已略過。

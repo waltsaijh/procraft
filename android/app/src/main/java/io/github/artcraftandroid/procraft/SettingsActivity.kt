@@ -24,7 +24,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
@@ -173,7 +173,7 @@ private fun SettingsScreen(prefs: android.content.SharedPreferences, onDone: () 
                 Row(
                     Modifier.fillMaxWidth().clickable {
                         io.github.artcraftandroid.procraft.ui.shareLog(context, scope) {
-                            android.widget.Toast.makeText(context, io.github.artcraftandroid.procraft.ui.LOG_NOT_READY, android.widget.Toast.LENGTH_LONG).show()
+                            android.widget.Toast.makeText(context, io.github.artcraftandroid.procraft.zh.zh(io.github.artcraftandroid.procraft.ui.LOG_NOT_READY), android.widget.Toast.LENGTH_LONG).show()
                         }
                     }.padding(horizontal = 16.dp, vertical = 14.dp),
                     verticalAlignment = Alignment.CenterVertically,

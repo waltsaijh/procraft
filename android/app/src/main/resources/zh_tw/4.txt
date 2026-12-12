@@ -1,0 +1,195 @@
+# 第 4 部分：手勢控制、鍵盤快速鍵、核心訊息
+
+# 手勢控制
+General ⇒ 一般
+Customize smudge ⇒ 自訂塗抹
+Customize erase ⇒ 自訂擦除
+Customize assisted drawing ⇒ 自訂輔助繪圖
+Customize eyedropper ⇒ 自訂滴管
+Customize QuickShape ⇒ 自訂速創形狀
+Customize QuickMenu ⇒ 自訂速選選單
+Customize full screen ⇒ 自訂全螢幕
+Customize clear layer ⇒ 自訂清除圖層
+Customize copy & paste ⇒ 自訂複製並貼上
+Customize layer select ⇒ 自訂圖層選取
+Customize hover ⇒ 自訂懸停
+Layer Select ⇒ 圖層選取
+Reset to defaults ⇒ 重設為預設值
+Reset gesture controls? ⇒ 重設手勢控制？
+Every gesture goes back to how the app starts out. ⇒ 所有手勢都會回到 App 的初始設定。
+Delay ⇒ 延遲
+ERASE ⇒ 擦除
+HOVER ⇒ 懸停
+TOUCH ⇒ 觸控
+PEN ⇒ 觸控筆
+HOLD ⇒ 按住
+SCRUB ⇒ 來回擦動
+AUTO ⇒ 自動
+Tap □ ⇒ 點一下 □
+Touch ⇒ 觸控
+Three-finger swipe ⇒ 三指滑動
+Four-finger tap ⇒ 四指點一下
+Touch and hold ⇒ 按住
+Scrub ⇒ 來回擦動
+Draw and hold ⇒ 畫完後停住
+Automatic Full Screen ⇒ 自動全螢幕
+Finger strokes smudge ⇒ 用手指滑動即可塗抹
+Pen strokes smudge ⇒ 用觸控筆滑動即可塗抹
+Finger strokes smudge while □ is held down ⇒ 按住 □ 時，用手指滑動即可塗抹
+Pen strokes smudge while □ is held down ⇒ 按住 □ 時，用觸控筆滑動即可塗抹
+Finger strokes erase ⇒ 用手指滑動即可擦除
+Pen strokes erase ⇒ 用觸控筆滑動即可擦除
+Finger strokes erase while □ is held down ⇒ 按住 □ 時，用手指滑動即可擦除
+Pen strokes erase while □ is held down ⇒ 按住 □ 時，用觸控筆滑動即可擦除
+Pen strokes erase while the pen button is held down ⇒ 按住觸控筆按鈕時，用筆滑動即可擦除
+Pen strokes erase while the second pen button is held down ⇒ 按住觸控筆的第二個按鈕時，用筆滑動即可擦除
+Turns drawing assist on or off for this layer ⇒ 為此圖層開啟或關閉輔助繪圖
+Finger strokes follow the drawing guide ⇒ 手指筆觸會依循繪圖指引
+Pen strokes follow the drawing guide ⇒ 觸控筆筆觸會依循繪圖指引
+Finger strokes follow the guide while □ is held down ⇒ 按住 □ 時，手指筆觸會依循指引
+Pen strokes follow the guide while □ is held down ⇒ 按住 □ 時，觸控筆筆觸會依循指引
+Opens or closes the eyedropper ⇒ 開啟或關閉滴管
+A finger on the canvas picks a colour ⇒ 手指放在畫布上即可選取顏色
+A finger picks a colour while □ is held down ⇒ 按住 □ 時，用手指選取顏色
+The pen picks a colour while □ is held down ⇒ 按住 □ 時，用觸控筆選取顏色
+Opens the eyedropper ⇒ 開啟滴管
+A finger kept still on the canvas picks a colour ⇒ 手指在畫布上停住即可選取顏色
+Turns the last stroke into a shape ⇒ 將最後一筆變成形狀
+A finger touch turns the last stroke into a shape ⇒ 用手指輕觸即可將最後一筆變成形狀
+Three fingers swiped down turn the last stroke into a shape ⇒ 三指向下滑即可將最後一筆變成形狀
+Four fingers tapped turn the last stroke into a shape ⇒ 四指點一下即可將最後一筆變成形狀
+Pausing at the end of a stroke turns it into a shape ⇒ 畫完一筆後稍作停留，即可將這一筆轉成形狀
+Opens or closes the quick menu ⇒ 開啟或關閉速選選單
+A finger touch opens the quick menu ⇒ 用手指輕觸即可開啟速選選單
+A finger opens the quick menu while □ is held down ⇒ 按住 □ 時，用手指開啟速選選單
+The pen opens the quick menu while □ is held down ⇒ 按住 □ 時，用觸控筆開啟速選選單
+Three fingers swiped down open the quick menu ⇒ 三指向下滑即可開啟速選選單
+Four fingers tapped open or close the quick menu ⇒ 四指點一下即可開啟或關閉速選選單
+Opens the quick menu ⇒ 開啟速選選單
+A finger kept still on the canvas opens the quick menu ⇒ 手指在畫布上停住即可開啟速選選單
+A finger touch shows or hides the interface ⇒ 用手指輕觸即可顯示或隱藏介面
+Three fingers swiped down show or hide the interface ⇒ 三指向下滑即可顯示或隱藏介面
+Four fingers tapped show or hide the interface ⇒ 四指點一下即可顯示或隱藏介面
+Shows or hides the interface ⇒ 顯示或隱藏介面
+The interface steps aside while you paint ⇒ 繪畫時介面會自動讓開
+Rubbing three fingers back and forth clears the layer ⇒ 三指來回擦動即可清除圖層
+Three fingers swiped down clear the layer ⇒ 三指向下滑即可清除圖層
+Four fingers tapped clear the layer ⇒ 四指點一下即可清除圖層
+Clears the layer ⇒ 清除圖層
+A finger kept still on the canvas clears the layer ⇒ 手指在畫布上停住即可清除圖層
+Opens the copy and paste menu ⇒ 開啟「複製並貼上」選單
+A finger touch opens the copy and paste menu ⇒ 用手指輕觸即可開啟「複製並貼上」選單
+A finger opens the copy and paste menu while □ is held down ⇒ 按住 □ 時，用手指開啟「複製並貼上」選單
+The pen opens the copy and paste menu while □ is held down ⇒ 按住 □ 時，用觸控筆開啟「複製並貼上」選單
+Three fingers swiped down open the copy and paste menu ⇒ 三指向下滑即可開啟「複製並貼上」選單
+Four fingers tapped open the copy and paste menu ⇒ 四指點一下即可開啟「複製並貼上」選單
+A finger kept still on the canvas opens the copy and paste menu ⇒ 手指在畫布上停住即可開啟「複製並貼上」選單
+A finger touch picks the layer drawn there ⇒ 用手指輕觸即可選擇該處的圖層
+A finger picks the layer drawn there while □ is held down ⇒ 按住 □ 時，用手指選擇該處的圖層
+The pen picks the layer drawn there while □ is held down ⇒ 按住 □ 時，用觸控筆選擇該處的圖層
+Picks the layer drawn under the pen ⇒ 選擇觸控筆下方的圖層
+A finger kept still picks the layer drawn there ⇒ 手指停住即可選擇該處的圖層
+While the pen hovers, drag a finger for opacity and pinch for size ⇒ 觸控筆懸停時，單指拖移可調整不透明度，雙指捏合可調整尺寸
+Painting with a finger ⇒ 用手指繪畫
+One finger paints as the pen does ⇒ 單指可以像觸控筆一樣繪畫
+Move the canvas with one finger ⇒ 用單指移動畫布
+One finger drags the canvas instead of painting; the pen still paints ⇒ 用單指拖移畫布時不會畫出筆觸，仍可用觸控筆繪畫
+Disable undo and redo gestures ⇒ 停用還原與重做手勢
+Two- and three-finger taps leave the history alone ⇒ 雙指或三指點一下時，不會還原或重做
+Rotate with pinch zoom ⇒ 捏合縮放時旋轉
+Two fingers turn the canvas as they zoom it ⇒ 雙指縮放畫布時也會旋轉畫布
+Turn Liquify with the pen ⇒ 用觸控筆旋轉液化
+Rolling the pen's barrel turns Liquify's twirl ⇒ 轉動觸控筆筆身即可改變液化的扭轉
+A finger paints a model; with □ held it turns it ⇒ 手指可以在模型上繪畫；按住 □ 時則會旋轉模型
+
+# 鍵盤快速鍵與指令
+Tools ⇒ 工具
+Brush size ⇒ 筆刷尺寸
+Panels ⇒ 面板
+View ⇒ 顯示方式
+Turn the canvas ⇒ 旋轉畫布
+Pan ⇒ 平移
+Grey view ⇒ 灰階檢視
+Move a pixel ⇒ 移動一個像素
+Copy the layer ⇒ 複製圖層
+Cut the layer ⇒ 剪下圖層
+Copy the canvas ⇒ 複製畫布
+Duplicate the layer ⇒ 建立圖層複本
+Clear the layer ⇒ 清除圖層
+Eyedropper: the next touch picks a colour ⇒ 滴管：下一次觸碰會選取顏色
+The modify button □, as long as it is held ⇒ 修改按鈕 □（按住期間）
+Perspective guide on or off ⇒ 開啟或關閉透視指引
+Transforming: move it a pixel ⇒ 變形中：移動一個像素
+Transforming: move it left ⇒ 變形中：向左移動
+Transforming: move it right ⇒ 變形中：向右移動
+Transforming: move it up ⇒ 變形中：向上移動
+Transforming: move it down ⇒ 變形中：向下移動
+Hide or show the interface ⇒ 隱藏或顯示介面
+Smaller or bigger by 1% ⇒ 縮小或放大 1%
+Smaller by 1% ⇒ 縮小 1%
+Bigger by 1% ⇒ 放大 1%
+By 5% ⇒ 5%
+Smaller by 5% ⇒ 縮小 5%
+Bigger by 5% ⇒ 放大 5%
+By 10% ⇒ 10%
+Smaller by 10% ⇒ 縮小 10%
+Bigger by 10% ⇒ 放大 10%
+Grey view, to check values ⇒ 灰階檢視，用來檢查明暗
+Zoom in or out ⇒ 放大或縮小
+Zoom in ⇒ 放大
+Zoom out ⇒ 縮小
+Fit the canvas ⇒ 縮放畫布至螢幕大小
+Turn the canvas 15° (with Shift, back) ⇒ 旋轉畫布 15°（按住 Shift 則反向）
+R and drag ⇒ 按住 R 並拖移
+Turn the canvas (with Shift, in 15° steps) ⇒ 旋轉畫布（按住 Shift 則每次轉 15°）
+Close what is open, or set the canvas upright ⇒ 關閉已開啟的項目，或將畫布轉正
+Full screen, or back to a window ⇒ 切換全螢幕與視窗模式
+Turn the canvas a step ⇒ 將畫布旋轉一次
+Turn it back a step ⇒ 將畫布反向旋轉一次
+Pan left ⇒ 向左平移
+Pan right ⇒ 向右平移
+Pan up ⇒ 向上平移
+Pan down ⇒ 向下平移
+Open or import ⇒ 開啟或匯入
+Space ⇒ 空白鍵
+Enter ⇒ Enter
+Turn step ⇒ 每次旋轉角度
+That key stays as it is: {0}. ⇒ 該按鍵維持不變：{~0}。
+There are no shortcuts to change. ⇒ 沒有可更改的快速鍵。
+Shortcuts ⇒ 快速鍵
+Press the new keys. Escape goes back. ⇒ 請按下新的按鍵。按 Esc 返回。
+No keys ⇒ 沒有按鍵
+Every shortcut is as it came. ⇒ 所有快速鍵都是預設值。
+Taken from {0}. ⇒ 已從「{~0}」移至此處。
+Change shortcuts ⇒ 更改快速鍵
+
+# 系統與儲存訊息
+Not enough storage: free some space to keep saving ⇒ 儲存空間不足，請先騰出空間再繼續儲存
+Leaving without saving loses the changes made since it was last saved. ⇒ 若不儲存就離開，上次儲存後的變更將會遺失。
+Leaving without saving loses this artwork. ⇒ 若不儲存就離開，這件作品將會遺失。
+Not enough storage ⇒ 儲存空間不足
+Free some space to keep saving. {0} ⇒ 請先騰出空間再繼續儲存。{~0}
+This artwork couldn't be saved ⇒ 無法儲存這件作品
+This artwork couldn't be saved. ⇒ 無法儲存這件作品。
+The layer “{0}” couldn't be read and shows empty. Its file is kept as it was. ⇒ 無法讀取圖層「{0}」，因此會顯示空白圖層。原始檔案未變更。
+The graphics stopped working. Go back to the gallery and open the artwork again: it comes back as last saved. ⇒ 圖形處理已停止運作。請回到圖庫重新開啟作品，作品將恢復為上次儲存的狀態。
+There isn't enough graphics memory to smudge on this canvas. ⇒ 顯示記憶體不足，無法在此畫布上塗抹。
+The canvas couldn't be cropped, most likely for lack of graphics memory. Nothing was changed. ⇒ 無法裁切畫布，可能是顯示記憶體不足。畫布未變更。
+The graphics stopped working before this artwork was first saved, so it couldn't be kept. ⇒ 圖形處理在首次儲存前停止運作，因此無法保留這件作品。
+The graphics stopped working, and the artwork couldn't be opened again. It is kept as it was last saved: go back to the gallery and open it again. ⇒ 圖形處理已停止運作，無法重新開啟作品。作品仍保留上次儲存的狀態，請回到圖庫再試一次。
+The graphics stopped working and were started again. The artwork is back as it was last saved{0}; changes made after that couldn't be kept. ⇒ 圖形處理停止運作並已重新啟動。作品已回到上次儲存的狀態{0}；之後所做的變更無法保留。
+The graphics stopped working and were started again. The artwork hadn't been saved yet, so its layers start again empty. ⇒ 圖形處理停止運作並已重新啟動。作品尚未儲存，因此圖層會重新變成空白。
+The graphics stopped working, so the latest changes couldn't be saved. The artwork is kept as it was last saved{0}. ⇒ 圖形處理停止運作，無法儲存最新的變更。作品會保持上次儲存的狀態{0}。
+An artwork can't be read by this version of ProCraft, so the gallery doesn't show it. It may have been saved by a newer version, or be damaged. Nothing in it has been changed: it is kept as it is, in {0}. ⇒ 這個版本的 ProCraft 無法讀取某件作品，因此圖庫中不會顯示。它可能是由較新的版本儲存，或已經損毀。作品內容沒有任何變更，仍原樣保存在 {0}。
+ProCraft closed while opening this artwork ⇒ ProCraft 在開啟這件作品時意外關閉
+Your device ran low on memory. Closing other apps first may help. ⇒ 裝置的記憶體不足。先關閉其他 App 也許會有幫助。
+It crashed. It may crash again if you open it now. Share the log so the problem can be found. ⇒ App 當機了。現在開啟可能會再次當機。請分享記錄檔，以便找出問題。
+It may close again if you open it now. Share the log so the problem can be found. ⇒ 現在開啟可能會再次關閉。請分享記錄檔，以便找出問題。
+The time-lapse couldn't be kept. The disk may be full: replay and export leave out what wasn't kept. ⇒ 無法儲存縮時影片，磁碟空間可能不足。重播和匯出時會略過未儲存的部分。
+This fill is too big for a plugin: it stays as it is. ⇒ 填色範圍太大，擴充功能無法處理，填色結果維持不變。
+There's no room for another layer. ⇒ 沒有空間可以再加入圖層。
+
+# 匯入格式
+Display P3 ⇒ Display P3
+sRGB ⇒ sRGB
+CMYK ⇒ CMYK

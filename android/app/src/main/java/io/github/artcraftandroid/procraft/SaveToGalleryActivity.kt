@@ -35,7 +35,7 @@ class SaveToGalleryActivity : ComponentActivity() {
         if (granted) {
             save()
         } else {
-            Toast.makeText(applicationContext, "Couldn't save to Gallery without storage access", Toast.LENGTH_LONG).show()
+            Toast.makeText(applicationContext, io.github.artcraftandroid.procraft.zh.zh("Couldn't save to Gallery without storage access"), Toast.LENGTH_LONG).show()
             finish()
         }
     }
@@ -47,7 +47,7 @@ class SaveToGalleryActivity : ComponentActivity() {
             files.isEmpty() -> {
                 // (gone from the cache since they were shared): said, not a window that closes on nothing
                 AppLog.w("ProCraft", "none of the ${asked.size} files to save to the gallery is there any more (${describeAsk(intent)})")
-                Toast.makeText(applicationContext, gallerySavedNote(0, asked.size.coerceAtLeast(1)), Toast.LENGTH_LONG).show()
+                Toast.makeText(applicationContext, io.github.artcraftandroid.procraft.zh.zh(gallerySavedNote(0, asked.size.coerceAtLeast(1))), Toast.LENGTH_LONG).show()
                 finish()
             }
             Build.VERSION.SDK_INT < Build.VERSION_CODES.Q &&
@@ -75,7 +75,7 @@ class SaveToGalleryActivity : ComponentActivity() {
                     .also { if (!it) AppLog.w("ProCraft", "${f.name} (${f.length()} bytes, $type) wasn't saved to the gallery") }
             }
             android.os.Handler(android.os.Looper.getMainLooper()).post {
-                Toast.makeText(app, gallerySavedNote(saved, of), if (saved == of) Toast.LENGTH_SHORT else Toast.LENGTH_LONG).show()
+                Toast.makeText(app, io.github.artcraftandroid.procraft.zh.zh(gallerySavedNote(saved, of)), if (saved == of) Toast.LENGTH_SHORT else Toast.LENGTH_LONG).show()
             }
         }
         finish()

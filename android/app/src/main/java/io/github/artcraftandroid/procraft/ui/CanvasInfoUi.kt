@@ -32,7 +32,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -196,7 +196,7 @@ fun CanvasInfo(vm: CanvasViewModel) {
                         Modifier.size(65.dp, 53.dp).clip(CircleShape).background(if (chosen) Pc.Accent else Color.Transparent).clickable { page = i },
                         contentAlignment = Alignment.Center,
                     ) {
-                        Icon(tab.icon, contentDescription = tab.label, tint = if (chosen) Color.White else RailIdle, modifier = Modifier.requiredSize(tab.size))
+                        Icon(tab.icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(tab.label), tint = if (chosen) Color.White else RailIdle, modifier = Modifier.requiredSize(tab.size))
                     }
                     Spacer(Modifier.height(3.dp))
                 }
@@ -223,7 +223,7 @@ fun CanvasInfo(vm: CanvasViewModel) {
             }
             Spacer(Modifier.width(13.dp))
             Box(Modifier.size(44.dp, 45.dp).clip(CircleShape).background(DoneBlue).clickable { done() }, contentAlignment = Alignment.Center) {
-                Icon(PcIcons.DoneTick, contentDescription = "Done", tint = Color.White, modifier = Modifier.requiredSize(40.dp))
+                Icon(PcIcons.DoneTick, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Done"), tint = Color.White, modifier = Modifier.requiredSize(40.dp))
             }
         }
         Column(Modifier.padding(start = if (wide) WideContentStart else 105.dp, end = if (wide) WideContentEnd else 24.dp, top = 100.dp).kineticVerticalScroll(rememberScrollState())) {
@@ -365,8 +365,8 @@ private fun AboutCard(photo: ImageBitmap?, author: String, onAuthor: (String) ->
             Modifier.align(Alignment.TopCenter).padding(top = 30.dp).size(97.dp).clip(CircleShape).background(PhotoFill).clickable(onClick = onPhoto),
             contentAlignment = Alignment.Center,
         ) {
-            if (photo != null) Image(photo, contentDescription = "Author photo", contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
-            else Icon(PcIcons.Person, contentDescription = "Add a photo", tint = PhotoGlyph, modifier = Modifier.size(48.dp))
+            if (photo != null) Image(photo, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Author photo"), contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
+            else Icon(PcIcons.Person, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Add a photo"), tint = PhotoGlyph, modifier = Modifier.size(48.dp))
         }
         Row(Modifier.align(Alignment.TopCenter).padding(top = 146.dp), verticalAlignment = Alignment.Bottom) {
             Text("Made by ", color = Ink, fontSize = 21.sp)
@@ -413,14 +413,15 @@ private fun AboutCard(photo: ImageBitmap?, author: String, onAuthor: (String) ->
             Text("Sign here", color = SignInk, fontSize = 11.sp, modifier = Modifier.offset(x = 50.dp, y = 90.dp))
             // always there, at the line's end
             Box(Modifier.offset(x = 330.dp, y = 58.dp).size(22.dp).clip(CircleShape).background(SignClear).clickable { signature.clear() }, contentAlignment = Alignment.Center) {
-                Icon(PcIcons.Cross, contentDescription = "Clear the signature", tint = CardFill, modifier = Modifier.size(14.dp))
+                Icon(PcIcons.Cross, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Clear the signature"), tint = CardFill, modifier = Modifier.size(14.dp))
             }
         }
     }
 }
 
 private fun dateText(ms: Long): String =
-    DateFormat.getDateInstance(DateFormat.LONG).format(Date(ms)) + " at " + DateFormat.getTimeInstance(DateFormat.SHORT).format(Date(ms))
+    DateFormat.getDateInstance(DateFormat.LONG, java.util.Locale.TAIWAN).format(Date(ms)) + " " +
+        DateFormat.getTimeInstance(DateFormat.SHORT, java.util.Locale.TAIWAN).format(Date(ms))
 
 private fun megabytes(bytes: Long) = "%.2f MB".format(bytes / 1_000_000.0)
 

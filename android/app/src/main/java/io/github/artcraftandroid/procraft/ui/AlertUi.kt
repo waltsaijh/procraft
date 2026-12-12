@@ -28,7 +28,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -124,11 +124,11 @@ fun <T : Any> Alert(
             val density = androidx.compose.ui.platform.LocalDensity.current
             val said = message(kept)
             val titled = with(density) {
-                measurer.measure(title(kept), androidx.compose.ui.text.TextStyle(fontSize = 26.sp, fontWeight = FontWeight.Bold)).size.width.toDp() +
+                measurer.measure(io.github.artcraftandroid.procraft.zh.zh(title(kept)), androidx.compose.ui.text.TextStyle(fontSize = 26.sp, fontWeight = FontWeight.Bold)).size.width.toDp() +
                     if (icon != null) 32.dp else 0.dp
             }
             val words = with(density) {
-                val m = if (said.isEmpty()) 0 else measurer.measure(said, androidx.compose.ui.text.TextStyle(fontSize = 16.sp, lineHeight = 20.sp)).size.width
+                val m = if (said.isEmpty()) 0 else measurer.measure(io.github.artcraftandroid.procraft.zh.zh(said), androidx.compose.ui.text.TextStyle(fontSize = 16.sp, lineHeight = 20.sp)).size.width
                 maxOf(m.toDp(), titled)
             }
             val width = (words + AlertTextSide * 2).coerceIn(need, maxOf(AlertMostWidth, need))

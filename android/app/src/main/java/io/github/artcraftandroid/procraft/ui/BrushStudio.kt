@@ -28,7 +28,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -405,7 +405,7 @@ private fun BlendPicker(vm: CanvasViewModel, c: StudioControl.Picker) {
         Text(c.label, color = StudioDim, fontSize = 17.sp, maxLines = 1, modifier = Modifier.weight(1f))
         // a file may give the grain a layer mode the list leaves out
         val name = (modes + vm.blendModeList).firstOrNull { it.id.toInt() == current }?.name ?: "Normal"
-        Text(name, color = Pc.Accent, fontSize = 17.sp, maxLines = 1, modifier = Modifier.tap { open = true })
+        Text(io.github.artcraftandroid.procraft.zh.zhBlend(name), color = Pc.Accent, fontSize = 17.sp, maxLines = 1, modifier = Modifier.tap { open = true })
     }
     if (open) {
         BlendModeList(modes, current, at) { picked ->
@@ -604,7 +604,7 @@ private fun BlendModeList(modes: List<io.github.artcraftandroid.procraft.core.Bl
                         .padding(start = 12.dp, end = 18.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Text(m.name, color = if (picked) Color.White else ModeListInk, fontSize = 17.sp, maxLines = 1, modifier = Modifier.weight(1f))
+                    Text(io.github.artcraftandroid.procraft.zh.zhBlend(m.name), color = if (picked) Color.White else ModeListInk, fontSize = 17.sp, maxLines = 1, modifier = Modifier.weight(1f))
                     // its 26 frame centred 31 in from the right
                     PcIcons.BlendGlyphs[m.name]?.let { Icon(it, contentDescription = null, tint = if (picked) Color.White else ModeListGlyph, modifier = Modifier.size(26.dp)) }
                 }
@@ -721,7 +721,7 @@ private fun StudioRail(vm: CanvasViewModel) {
                 contentAlignment = Alignment.Center,
             ) {
                 // drawn in a 50 frame, fitted to the tab's own size
-                Icon(tab.icon, contentDescription = tab.name, tint = if (on) Color.White else StudioTabIcon, modifier = Modifier.requiredSize(tab.iconSize))
+                Icon(tab.icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(tab.name), tint = if (on) Color.White else StudioTabIcon, modifier = Modifier.requiredSize(tab.iconSize))
             }
         }
     }
@@ -798,7 +798,7 @@ private fun StudioPad(vm: CanvasViewModel, modifier: Modifier) {
             }
             Spacer(Modifier.width(13.dp))
             Box(Modifier.size(44.dp).clip(CircleShape).background(StudioDone).tap { vm.closeStudio(keep = true) }, contentAlignment = Alignment.Center) {
-                Icon(PcIcons.DoneTick, contentDescription = "Done", tint = Color.White, modifier = Modifier.requiredSize(40.dp))
+                Icon(PcIcons.DoneTick, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Done"), tint = Color.White, modifier = Modifier.requiredSize(40.dp))
             }
         }
     }
@@ -1045,8 +1045,8 @@ private fun AboutBrush(vm: CanvasViewModel) {
                     Spacer(Modifier.width(6.dp))
                     // the short date and time with a comma between
                     val day = java.util.Date(made * 1000)
-                    val at = java.text.DateFormat.getDateInstance(java.text.DateFormat.SHORT).format(day) + ", " +
-                        java.text.DateFormat.getTimeInstance(java.text.DateFormat.SHORT).format(day)
+                    val at = java.text.DateFormat.getDateInstance(java.text.DateFormat.SHORT, java.util.Locale.TAIWAN).format(day) + " " +
+                        java.text.DateFormat.getTimeInstance(java.text.DateFormat.SHORT, java.util.Locale.TAIWAN).format(day)
                     Text("Last reset point: $at", color = AboutRowInk, fontSize = 13.sp, maxLines = 1)
                 }
             }
@@ -1487,7 +1487,7 @@ private fun KeypadTabRow(pages: List<KeypadPage>, chosen: KeypadPage, onChoose: 
                     KeypadPage.PRESSURE -> PcIcons.PenPressure
                     KeypadPage.TILT -> PcIcons.PenTilt
                 }
-                Icon(icon, contentDescription = p.name.lowercase().replaceFirstChar { it.uppercase() }, tint = if (p == chosen) Color.White else KeypadTabInk, modifier = Modifier.requiredSize(30.dp))
+                Icon(icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(p.name.lowercase().replaceFirstChar { it.uppercase() }), tint = if (p == chosen) Color.White else KeypadTabInk, modifier = Modifier.requiredSize(30.dp))
             }
         }
     }
@@ -1558,7 +1558,7 @@ private fun KeypadTilt(extras: KeypadExtras) {
 private fun KeypadKey(label: String, width: Dp, height: Dp = 66.dp, onClick: () -> Unit) {
     Box(Modifier.size(width, height).clip(RoundedCornerShape(12.dp)).background(KeypadKey).tap(onClick = onClick), contentAlignment = Alignment.Center) {
         if (label == "⌫") {
-            Icon(PcIcons.Backspace, contentDescription = "Back space", tint = KeypadInk, modifier = Modifier.size(26.dp))
+            Icon(PcIcons.Backspace, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Back space"), tint = KeypadInk, modifier = Modifier.size(26.dp))
         } else {
             Text(label, color = KeypadInk, fontSize = 29.sp)
         }
@@ -1572,7 +1572,7 @@ private fun FittedLabel(label: String, modifier: Modifier) {
     androidx.compose.foundation.layout.BoxWithConstraints(modifier) {
         val room = constraints.maxWidth
         val size = remember(label, room) {
-            fun wide(sp: Float) = measurer.measure(label, androidx.compose.ui.text.TextStyle(fontSize = sp.sp), maxLines = 1, softWrap = false).size.width
+            fun wide(sp: Float) = measurer.measure(io.github.artcraftandroid.procraft.zh.zh(label), androidx.compose.ui.text.TextStyle(fontSize = sp.sp), maxLines = 1, softWrap = false).size.width
             var sp = 17f
             while (sp > 17f * 0.6f && wide(sp) > room) sp -= 0.5f
             sp

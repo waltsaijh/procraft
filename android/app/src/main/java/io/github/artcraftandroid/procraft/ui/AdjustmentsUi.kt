@@ -24,7 +24,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -110,7 +110,7 @@ fun AdjustmentsPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modif
             // turned to the filters, the way back is the panels' own, the title beside it
             Row(Modifier.fillMaxWidth().height(52.dp).padding(start = 8.dp, top = 17.dp, bottom = 1.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(44.dp, 34.dp).clickable { showFilters = false }, contentAlignment = Alignment.Center) {
-                    Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
+                    Icon(PcIcons.ChevronLeft, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Back"), tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
                 }
                 Text("Plugins", color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1)
             }
@@ -561,12 +561,12 @@ fun GradientMapPanel(vm: CanvasViewModel, modifier: Modifier = Modifier) {
             Text(if (editing != null) "Gradient Map" else "Gradient Library", color = MenuText, fontSize = 20.sp, fontWeight = FontWeight.Bold, maxLines = 1, modifier = Modifier.weight(1f).padding(start = 14.dp))
             if (editing != null) {
                 Box(Modifier.size(40.dp).clip(androidx.compose.foundation.shape.CircleShape).background(GradientDone).tap { vm.endGradientEdit() }, contentAlignment = Alignment.Center) {
-                    Icon(PcIcons.DoneTick, contentDescription = "Done", tint = Color.White, modifier = Modifier.requiredSize(36.dp))
+                    Icon(PcIcons.DoneTick, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Done"), tint = Color.White, modifier = Modifier.requiredSize(36.dp))
                 }
             } else {
                 val disc = androidx.compose.foundation.shape.CircleShape
                 Box(Modifier.size(40.dp).clip(disc).background(PlusDisc).border(1.dp, PlusRim, disc).tap { vm.newGradient() }, contentAlignment = Alignment.Center) {
-                    Icon(PcIcons.Add, contentDescription = "New gradient", tint = PlusGlyph, modifier = Modifier.requiredSize(34.dp))
+                    Icon(PcIcons.Add, contentDescription = io.github.artcraftandroid.procraft.zh.zh("New gradient"), tint = PlusGlyph, modifier = Modifier.requiredSize(34.dp))
                 }
             }
         }
@@ -938,7 +938,7 @@ private fun LiquifyWide(vm: CanvasViewModel, width: Dp, modifier: Modifier) {
 private fun LiquifyButton(icon: androidx.compose.ui.graphics.vector.ImageVector, label: String, ink: Color, words: Color, iconSize: Dp, enabled: Boolean = true, onClick: () -> Unit) {
     Box(Modifier.size(75.dp, 60.dp).then(if (enabled) Modifier.tap(onClick = onClick) else Modifier)) {
         Box(Modifier.align(Alignment.TopCenter).offset(y = 9.dp - 12.dp).size(24.dp), contentAlignment = Alignment.Center) {
-            Icon(icon, contentDescription = label, tint = ink, modifier = Modifier.requiredSize(iconSize))
+            Icon(icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(label), tint = ink, modifier = Modifier.requiredSize(iconSize))
         }
         Text(label, color = words, fontSize = 13.sp, maxLines = 1, modifier = Modifier.align(Alignment.TopCenter).padding(top = 22.dp))
     }
@@ -1023,7 +1023,8 @@ fun AdjustModes(vm: CanvasViewModel, modifier: Modifier = Modifier) {
                 // drawn in 27 x 32 (the pencil 24 x 32) frames, shown as they are
                 Icon(icon, contentDescription = null, tint = modesInk(chosen), modifier = Modifier.requiredSize(if (pencil) 24.dp else 27.dp, 32.dp))
                 Spacer(Modifier.width(1.5.dp))
-                Text(label, color = modesInk(chosen), fontSize = 14.sp, maxLines = 1)
+                // "Pencil" is the pen here (鉛筆 elsewhere, as a brush's sound)
+                Text(if (pencil) "觸控筆" else label, color = modesInk(chosen), fontSize = 14.sp, maxLines = 1)
             }
         }
     }

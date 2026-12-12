@@ -25,7 +25,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -258,7 +258,7 @@ fun CustomCanvasScreen(vm: CanvasViewModel, onMade: () -> Unit) {
                     // icons centred 43 in, whatever their size; the names 69 in (in the rail the
                     // icons centred in their cells, unnamed)
                     Box(if (fit.narrow) Modifier.fillMaxWidth() else Modifier.width(38.dp), contentAlignment = Alignment.Center) {
-                        Icon(s.icon, contentDescription = if (fit.narrow) s.label else null, tint = if (chosen) Color.White else IdleInk, modifier = Modifier.requiredSize(s.size))
+                        Icon(s.icon, contentDescription = io.github.artcraftandroid.procraft.zh.zh(if (fit.narrow) s.label else null), tint = if (chosen) Color.White else IdleInk, modifier = Modifier.requiredSize(s.size))
                     }
                     if (!fit.narrow) Text(s.label, color = if (chosen) Color.White else IdleInk, fontSize = 15.sp, modifier = Modifier.padding(start = 7.dp))
                 }
@@ -291,7 +291,7 @@ fun CustomCanvasScreen(vm: CanvasViewModel, onMade: () -> Unit) {
             }
             Spacer(Modifier.width(13.dp))
             Box(Modifier.size(44.dp, 45.dp).clip(CircleShape).background(DoneBlue).clickable { create() }, contentAlignment = Alignment.Center) {
-                Icon(PcIcons.DoneTick, contentDescription = "Create", tint = Color.White, modifier = Modifier.requiredSize(40.dp))
+                Icon(PcIcons.DoneTick, contentDescription = io.github.artcraftandroid.procraft.zh.zh("Create"), tint = Color.White, modifier = Modifier.requiredSize(40.dp))
             }
         }
         Column(Modifier.padding(start = fit.pageStart, end = 32.dp, top = 120.dp)) {
@@ -503,7 +503,7 @@ private fun Keypad(modifier: Modifier, fit: KeypadFit, unit: SizeUnit, onUnit: (
 
 @Composable
 private fun Key(label: String, fill: Color, ink: Color, size: androidx.compose.ui.unit.TextUnit, width: Dp, height: Dp, description: String? = null, onClick: () -> Unit) {
-    val named = if (description != null) Modifier.semantics { contentDescription = description } else Modifier
+    val named = if (description != null) Modifier.semantics { contentDescription = io.github.artcraftandroid.procraft.zh.zh(description) } else Modifier
     Box(Modifier.size(width, height).clip(RoundedCornerShape(8.dp)).background(fill).clickable(onClick = onClick).then(named), contentAlignment = Alignment.Center) {
         Text(label, color = ink, fontSize = size)
     }

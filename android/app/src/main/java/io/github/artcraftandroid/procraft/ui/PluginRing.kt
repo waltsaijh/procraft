@@ -94,7 +94,7 @@ fun PluginRingView(vm: CanvasViewModel, panel: PluginPanel) {
         // the backdrop, which takes its own taps (between the items) without closing
         Box(
             Modifier.offset(middle.x - reach, middle.y - reach).size(reach * 2).clip(CircleShape).background(Pc.PopoverFrost)
-                .semantics { contentDescription = panel.title }
+                .semantics { contentDescription = io.github.artcraftandroid.procraft.zh.zh(panel.title) }
                 .pointerInput(Unit) { awaitEachGesture { awaitFirstDown().consume() } },
         )
         // where the pen was
@@ -136,7 +136,7 @@ internal fun RingBrush(vm: CanvasViewModel, b: io.github.artcraftandroid.procraf
     Box(
         modifier.size(d).clip(CircleShape).background(if (chosen) Pc.RowSelected else Pc.ActionDisc)
             .then(if (chosen) Modifier.border(2.dp, Pc.Accent, CircleShape) else Modifier.border(1.dp, Pc.SwatchEdge, CircleShape))
-            .clickable(onClick = onTap).semantics { contentDescription = b.name },
+            .clickable(onClick = onTap).semantics { contentDescription = io.github.artcraftandroid.procraft.zh.zh(b.name) },
         contentAlignment = Alignment.Center,
     ) {
         preview?.let {

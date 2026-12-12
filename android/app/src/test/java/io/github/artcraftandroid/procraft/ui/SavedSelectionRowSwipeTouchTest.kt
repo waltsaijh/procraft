@@ -9,7 +9,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -44,7 +44,7 @@ class SavedSelectionRowSwipeTouchTest {
     private var deletes = 0
 
     private val touch by lazy {
-        RowSwipeTouch(compose, RowSwipeTouch.saying("Selection "), toTop = { list.scrollToItem(0) }, toMiddle = { list.scrollToItem(20) }, shut = { opened = null })
+        RowSwipeTouch(compose, RowSwipeTouch.saying("選取範圍 "), toTop = { list.scrollToItem(0) }, toMiddle = { list.scrollToItem(20) }, shut = { opened = null })
     }
 
     private fun show(stock: Boolean = false) {

@@ -25,7 +25,7 @@ import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -168,7 +168,7 @@ private fun TextureLibrary(vm: CanvasViewModel, key: String, onClose: () -> Unit
                                 contentAlignment = Alignment.Center,
                             ) {
                                 when {
-                                    tile.image != null -> Image(tile.image, contentDescription = tile.name, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
+                                    tile.image != null -> Image(tile.image, contentDescription = io.github.artcraftandroid.procraft.zh.zh(tile.name), contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
                                     tile.value == null -> Text("+", color = Pc.Accent, fontSize = 48.sp)
                                 }
                             }

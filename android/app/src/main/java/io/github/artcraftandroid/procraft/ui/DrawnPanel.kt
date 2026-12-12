@@ -10,7 +10,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.material3.Text
+import io.github.artcraftandroid.procraft.zh.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -166,7 +166,7 @@ private fun DrawScope.paintDrawn(op: DrawnOp, measurer: TextMeasurer, image: (St
             op.stroke?.let { drawPath(path, drawnColour(it), style = Stroke(op.width * d, join = StrokeJoin.Round)) }
         }
         is DrawnOp.Text -> {
-            val laid = measurer.measure(op.text, TextStyle(color = drawnColour(op.colour), fontSize = (op.size * d).toSp()), softWrap = false, maxLines = 1)
+            val laid = measurer.measure(io.github.artcraftandroid.procraft.zh.zh(op.text), TextStyle(color = drawnColour(op.colour), fontSize = (op.size * d).toSp(), localeList = io.github.artcraftandroid.procraft.zh.ZH_TW), softWrap = false, maxLines = 1)
             val width = laid.size.width.toFloat()
             val x = op.x * d - when (op.align) {
                 DrawnAlign.START -> 0f
